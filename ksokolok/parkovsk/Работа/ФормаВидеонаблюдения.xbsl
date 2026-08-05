@@ -1,3 +1,4 @@
+// Для Формы Видеонаблюдения
 @Обработчик
 метод ПослеСоздания()
     Компоненты.КамераНаВъезде.Содержимое = 
@@ -5,88 +6,83 @@
 <!DOCTYPE html>
 <html lang=\"ru\">
 <head>
-    <meta charset=\"UTF-8\">
-    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">
-    <title>MJPEG Поток с камеры</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #1a1a1a;
-            margin: 0;
-            padding: 20px;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-        }
-        
-        h1 {
-            color: #fff;
-            margin-bottom: 20px;
-        }
-        
-        .video-container {
-            background-color: #000;
-            padding: 10px;
-            border-radius: 8px;
-            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
-        }
-        
-        /* Основной стиль для MJPEG потока */
-        #mjpeg-stream {
-            max-width: 100%;
-            width: 640px;
-            height: auto;
-            display: block;
-            border-radius: 4px;
-        }
-        
-        .status {
-            color: #0f0;
-            margin-top: 10px;
-            font-size: 14px;
-        }
-        
-        .error {
-            color: #f00;
-            margin-top: 10px;
-            font-size: 14px;
-        }
-    </style>
+<meta charset=\"utf-8\">
+<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">
+<title>cam</title>
+<style>
+  *    { margin:0; padding:0; box-sizing:border-box; }
+  html, body { width:100%; height:100%; overflow:hidden; background:#000; }
+  #wrap { position:relative; width:100%; height:100%; }
+  #wrap img {
+    position:absolute; inset:0;
+    width:100%; height:100%;
+    object-fit:contain;
+    opacity:0;
+  }
+  #wrap img.on { opacity:1; }
+</style>
 </head>
 <body>
-    <h1>Прямая трансляция с камеры</h1>
-    
-    /*
-    <div class=\"video-container\">
-        <!-- Способ 1: Простой тег img для MJPEG -->
-        <img src=http://www.klex.ru>
-    </div>
-    
-    <div id=\"status-msg\" class=\"status\" style=\"display:none;\">✓ Поток подключен</div>
-    <div id=\"error-msg\" class=\"error\" style=\"display:none;\">✗ Ошибка подключения к потоку</div>
-    */
-    
-    <script>
-        // Способ 2: С автоматическим обновлением (альтернатива)
-        
-        const img = document.getElementById('mjpeg-stream');
-        let frameCount = 0;
-        
-        // Отслеживание активности потока
-        setInterval(() => {
-            const currentSrc = img.src;
-            const separator = currentSrc.includes('?') ? '&' : '?';
-            img.src = currentSrc + separator + 't=' + Date.now();
-            frameCount++;
-            console.log('Загружено кадров:', frameCount);
-        }, 1000); // Обновление каждую секунду (если нужно)
-        
-    </script>
+<div id=\"wrap\">
+  <img alt=\"\">
+  <img alt=\"\">
+</div>
+<script>
+(function () {
+  // ── settings ────────────────────────────────────────────────
+  // Proxy endpoint: server fetches the camera and returns one JPEG + CORS header.
+  //   1C HTTP-сервис:   /parking/hs/cam/frame
+  //   standalone proxy: http://localhost:8080/frame
+  var URL_FRAME = \"https://app-638368097.1cmycloud.com/applications/parkovsk/api/video/test\";
+  var PERIOD_MS = 1000;          // ~1 FPS
+  var SCALE = 0.85;
+  // ────────────────────────────────────────────────────────────
+
+  var buf = document.getElementById(\"wrap\").getElementsByTagName(\"img\");
+  var cur = 0;                   // index of the currently visible <img>
+  var timer = null;
+
+  function url() {
+    return URL_FRAME + (URL_FRAME.indexOf(\"?\") === -1 ? \"?\" : \"&\") + \"_=\" + Date.now();
+  }
+
+  function load() {
+    var back = buf[1 - cur];     // hidden buffer — loads without touching the picture
+
+    back.onload = function () {
+      buf[cur].classList.remove(\"on\");
+      back.classList.add(\"on\");
+      cur = 1 - cur;
+      timer = setTimeout(load, PERIOD_MS);
+    };
+    back.onerror = function () { timer = setTimeout(load, PERIOD_MS); }
+
+    back.src = url();
+  }
+
+  function stop() { clearTimeout(timer); timer = null; buf[0].onload = buf[1].onload = null; }
+
+  document.addEventListener(\"visibilitychange\", function () {
+    if (document.hidden) stop();
+    else if (!timer) load();
+  });
+
+  load();
+})();
+</script>
 </body>
 </html>
     "
 ;
+// <img src=\"https://app-638368097.1cmycloud.com/applications/parkovsk/api/video/test\" alt=\"\">
 
 метод КамераНаВъездеПослеЗагрузкиСодержимого(Источник: КонтейнерHtml, Событие: СобытиеКомпонента)
     
 ;
+
+/* @НаСервере @ДоступноСКлиента
+статический метод ЗапросККамере(АдресКамеры: Строка): ПотокЧтения
+    знч Клиент = КлиентHttp.СБазовымUrl(АдресКамеры)
+    знч Путь = ""
+    возврат Клиент.ЗапросGet(Путь).Выполнить().Тело
+; */
