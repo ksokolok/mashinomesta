@@ -1,0 +1,1307 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="4160" viewBox="0 0 1600 4160">
+
+  <defs>
+    <style>
+      .title { font: 700 28px Arial, sans-serif; fill: #17324d; }
+      .floorLabel { font: 700 44px Arial, sans-serif; fill: #17324d; }
+      .subLabel { font: 500 16px Arial, sans-serif; fill: #4d647c; }
+
+      .panel {
+        fill: #f4f7fa;
+        stroke: #c7d2df;
+        stroke-width: 2;
+        rx: 18;
+      }
+
+      .parkingArea {
+        fill: #e7eef5;
+        stroke: #d3dde8;
+        stroke-width: 1;
+        stroke-dasharray: 8 6;
+        rx: 12;
+      }
+
+      .driveLane {
+        fill: #ffffff;
+        stroke: #b7c7d8;
+        stroke-width: 1.5;
+        stroke-dasharray: 10 8;
+        rx: 10;
+      }
+
+      .driveLaneText {
+        font: 600 13px Arial, sans-serif;
+        fill: #6b7f95;
+      }
+
+      .parking-text {
+        font: 700 16px Arial, sans-serif;
+        fill: #124221;
+        pointer-events: none;
+      }
+
+      .parking-rect {
+        stroke-width: 1.5;
+        rx: 8;
+      }
+
+      .parking-place.is-free .parking-rect {
+        fill: #39c16c;
+        stroke: #1f8d4d;
+      }
+
+      .parking-place.is-busy .parking-rect {
+        fill: #e53935;
+        stroke: #a61f2b;
+      }
+
+      .parking-place.is-busy .parking-text {
+        fill: #ffffff;
+      }
+
+      .parking-place.is-reserved .parking-rect {
+        fill: #f9c74f;
+        stroke: #c58d00;
+      }
+
+      .parking-place.is-reserved .parking-text {
+        fill: #523b00;
+      }
+    </style>
+  </defs>
+
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="40" y="32" class="title">Карта парковочных мест</text>
+<text x="40" y="56" class="subLabel">3 этажа: А, Б, В • места 1–99 на каждом этаже • у каждого места есть id и data-атрибуты</text>
+<g id="floor-A" data-floor="А" data-floor-code="A">
+  <rect x="40" y="40" width="1520" height="1340" class="panel"/>
+  <text x="80" y="110" class="floorLabel">Этаж А</text>
+  <text x="80" y="135" class="subLabel">Места 1–99</text>
+  <rect x="320" y="90" width="858" height="1250" class="parkingArea"/>
+  <rect x="330" y="324.0" width="838" height="50" class="driveLane"/>
+  <text x="749.0" y="355.0" text-anchor="middle" class="driveLaneText">проезд</text>
+  <rect x="330" y="602.0" width="838" height="50" class="driveLane"/>
+  <text x="749.0" y="633.0" text-anchor="middle" class="driveLaneText">проезд</text>
+  <rect x="330" y="880.0" width="838" height="50" class="driveLane"/>
+  <text x="749.0" y="911.0" text-anchor="middle" class="driveLaneText">проезд</text>
+  <rect x="330" y="1158.0" width="838" height="50" class="driveLane"/>
+  <text x="749.0" y="1189.0" text-anchor="middle" class="driveLaneText">проезд</text>
+  <g id="place-A-1" class="parking-place is-free" data-place-key="А1" data-place-code="A1" data-floor="А" data-floor-code="A" data-number="1">
+    <rect x="340" y="110" width="58" height="98" class="parking-rect"/>
+    <text x="369.0" y="165.0" text-anchor="middle" class="parking-text">1</text>
+  </g>
+  <g id="place-A-2" class="parking-place is-free" data-place-key="А2" data-place-code="A2" data-floor="А" data-floor-code="A" data-number="2">
+    <rect x="416" y="110" width="58" height="98" class="parking-rect"/>
+    <text x="445.0" y="165.0" text-anchor="middle" class="parking-text">2</text>
+  </g>
+  <g id="place-A-3" class="parking-place is-free" data-place-key="А3" data-place-code="A3" data-floor="А" data-floor-code="A" data-number="3">
+    <rect x="492" y="110" width="58" height="98" class="parking-rect"/>
+    <text x="521.0" y="165.0" text-anchor="middle" class="parking-text">3</text>
+  </g>
+  <g id="place-A-4" class="parking-place is-free" data-place-key="А4" data-place-code="A4" data-floor="А" data-floor-code="A" data-number="4">
+    <rect x="568" y="110" width="58" height="98" class="parking-rect"/>
+    <text x="597.0" y="165.0" text-anchor="middle" class="parking-text">4</text>
+  </g>
+  <g id="place-A-5" class="parking-place is-free" data-place-key="А5" data-place-code="A5" data-floor="А" data-floor-code="A" data-number="5">
+    <rect x="644" y="110" width="58" height="98" class="parking-rect"/>
+    <text x="673.0" y="165.0" text-anchor="middle" class="parking-text">5</text>
+  </g>
+  <g id="place-A-6" class="parking-place is-free" data-place-key="А6" data-place-code="A6" data-floor="А" data-floor-code="A" data-number="6">
+    <rect x="720" y="110" width="58" height="98" class="parking-rect"/>
+    <text x="749.0" y="165.0" text-anchor="middle" class="parking-text">6</text>
+  </g>
+  <g id="place-A-7" class="parking-place is-free" data-place-key="А7" data-place-code="A7" data-floor="А" data-floor-code="A" data-number="7">
+    <rect x="796" y="110" width="58" height="98" class="parking-rect"/>
+    <text x="825.0" y="165.0" text-anchor="middle" class="parking-text">7</text>
+  </g>
+  <g id="place-A-8" class="parking-place is-free" data-place-key="А8" data-place-code="A8" data-floor="А" data-floor-code="A" data-number="8">
+    <rect x="872" y="110" width="58" height="98" class="parking-rect"/>
+    <text x="901.0" y="165.0" text-anchor="middle" class="parking-text">8</text>
+  </g>
+  <g id="place-A-9" class="parking-place is-free" data-place-key="А9" data-place-code="A9" data-floor="А" data-floor-code="A" data-number="9">
+    <rect x="948" y="110" width="58" height="98" class="parking-rect"/>
+    <text x="977.0" y="165.0" text-anchor="middle" class="parking-text">9</text>
+  </g>
+  <g id="place-A-10" class="parking-place is-free" data-place-key="А10" data-place-code="A10" data-floor="А" data-floor-code="A" data-number="10">
+    <rect x="1024" y="110" width="58" height="98" class="parking-rect"/>
+    <text x="1053.0" y="165.0" text-anchor="middle" class="parking-text">10</text>
+  </g>
+  <g id="place-A-11" class="parking-place is-free" data-place-key="А11" data-place-code="A11" data-floor="А" data-floor-code="A" data-number="11">
+    <rect x="1100" y="110" width="58" height="98" class="parking-rect"/>
+    <text x="1129.0" y="165.0" text-anchor="middle" class="parking-text">11</text>
+  </g>
+  <g id="place-A-22" class="parking-place is-free" data-place-key="А22" data-place-code="A22" data-floor="А" data-floor-code="A" data-number="22">
+    <rect x="340" y="220" width="58" height="98" class="parking-rect"/>
+    <text x="369.0" y="275.0" text-anchor="middle" class="parking-text">22</text>
+  </g>
+  <g id="place-A-21" class="parking-place is-free" data-place-key="А21" data-place-code="A21" data-floor="А" data-floor-code="A" data-number="21">
+    <rect x="416" y="220" width="58" height="98" class="parking-rect"/>
+    <text x="445.0" y="275.0" text-anchor="middle" class="parking-text">21</text>
+  </g>
+  <g id="place-A-20" class="parking-place is-free" data-place-key="А20" data-place-code="A20" data-floor="А" data-floor-code="A" data-number="20">
+    <rect x="492" y="220" width="58" height="98" class="parking-rect"/>
+    <text x="521.0" y="275.0" text-anchor="middle" class="parking-text">20</text>
+  </g>
+  <g id="place-A-19" class="parking-place is-free" data-place-key="А19" data-place-code="A19" data-floor="А" data-floor-code="A" data-number="19">
+    <rect x="568" y="220" width="58" height="98" class="parking-rect"/>
+    <text x="597.0" y="275.0" text-anchor="middle" class="parking-text">19</text>
+  </g>
+  <g id="place-A-18" class="parking-place is-free" data-place-key="А18" data-place-code="A18" data-floor="А" data-floor-code="A" data-number="18">
+    <rect x="644" y="220" width="58" height="98" class="parking-rect"/>
+    <text x="673.0" y="275.0" text-anchor="middle" class="parking-text">18</text>
+  </g>
+  <g id="place-A-17" class="parking-place is-free" data-place-key="А17" data-place-code="A17" data-floor="А" data-floor-code="A" data-number="17">
+    <rect x="720" y="220" width="58" height="98" class="parking-rect"/>
+    <text x="749.0" y="275.0" text-anchor="middle" class="parking-text">17</text>
+  </g>
+  <g id="place-A-16" class="parking-place is-free" data-place-key="А16" data-place-code="A16" data-floor="А" data-floor-code="A" data-number="16">
+    <rect x="796" y="220" width="58" height="98" class="parking-rect"/>
+    <text x="825.0" y="275.0" text-anchor="middle" class="parking-text">16</text>
+  </g>
+  <g id="place-A-15" class="parking-place is-free" data-place-key="А15" data-place-code="A15" data-floor="А" data-floor-code="A" data-number="15">
+    <rect x="872" y="220" width="58" height="98" class="parking-rect"/>
+    <text x="901.0" y="275.0" text-anchor="middle" class="parking-text">15</text>
+  </g>
+  <g id="place-A-14" class="parking-place is-free" data-place-key="А14" data-place-code="A14" data-floor="А" data-floor-code="A" data-number="14">
+    <rect x="948" y="220" width="58" height="98" class="parking-rect"/>
+    <text x="977.0" y="275.0" text-anchor="middle" class="parking-text">14</text>
+  </g>
+  <g id="place-A-13" class="parking-place is-free" data-place-key="А13" data-place-code="A13" data-floor="А" data-floor-code="A" data-number="13">
+    <rect x="1024" y="220" width="58" height="98" class="parking-rect"/>
+    <text x="1053.0" y="275.0" text-anchor="middle" class="parking-text">13</text>
+  </g>
+  <g id="place-A-12" class="parking-place is-free" data-place-key="А12" data-place-code="A12" data-floor="А" data-floor-code="A" data-number="12">
+    <rect x="1100" y="220" width="58" height="98" class="parking-rect"/>
+    <text x="1129.0" y="275.0" text-anchor="middle" class="parking-text">12</text>
+  </g>
+  <g id="place-A-23" class="parking-place is-free" data-place-key="А23" data-place-code="A23" data-floor="А" data-floor-code="A" data-number="23">
+    <rect x="340" y="388" width="58" height="98" class="parking-rect"/>
+    <text x="369.0" y="443.0" text-anchor="middle" class="parking-text">23</text>
+  </g>
+  <g id="place-A-24" class="parking-place is-free" data-place-key="А24" data-place-code="A24" data-floor="А" data-floor-code="A" data-number="24">
+    <rect x="416" y="388" width="58" height="98" class="parking-rect"/>
+    <text x="445.0" y="443.0" text-anchor="middle" class="parking-text">24</text>
+  </g>
+  <g id="place-A-25" class="parking-place is-free" data-place-key="А25" data-place-code="A25" data-floor="А" data-floor-code="A" data-number="25">
+    <rect x="492" y="388" width="58" height="98" class="parking-rect"/>
+    <text x="521.0" y="443.0" text-anchor="middle" class="parking-text">25</text>
+  </g>
+  <g id="place-A-26" class="parking-place is-free" data-place-key="А26" data-place-code="A26" data-floor="А" data-floor-code="A" data-number="26">
+    <rect x="568" y="388" width="58" height="98" class="parking-rect"/>
+    <text x="597.0" y="443.0" text-anchor="middle" class="parking-text">26</text>
+  </g>
+  <g id="place-A-27" class="parking-place is-free" data-place-key="А27" data-place-code="A27" data-floor="А" data-floor-code="A" data-number="27">
+    <rect x="644" y="388" width="58" height="98" class="parking-rect"/>
+    <text x="673.0" y="443.0" text-anchor="middle" class="parking-text">27</text>
+  </g>
+  <g id="place-A-28" class="parking-place is-free" data-place-key="А28" data-place-code="A28" data-floor="А" data-floor-code="A" data-number="28">
+    <rect x="720" y="388" width="58" height="98" class="parking-rect"/>
+    <text x="749.0" y="443.0" text-anchor="middle" class="parking-text">28</text>
+  </g>
+  <g id="place-A-29" class="parking-place is-free" data-place-key="А29" data-place-code="A29" data-floor="А" data-floor-code="A" data-number="29">
+    <rect x="796" y="388" width="58" height="98" class="parking-rect"/>
+    <text x="825.0" y="443.0" text-anchor="middle" class="parking-text">29</text>
+  </g>
+  <g id="place-A-30" class="parking-place is-free" data-place-key="А30" data-place-code="A30" data-floor="А" data-floor-code="A" data-number="30">
+    <rect x="872" y="388" width="58" height="98" class="parking-rect"/>
+    <text x="901.0" y="443.0" text-anchor="middle" class="parking-text">30</text>
+  </g>
+  <g id="place-A-31" class="parking-place is-free" data-place-key="А31" data-place-code="A31" data-floor="А" data-floor-code="A" data-number="31">
+    <rect x="948" y="388" width="58" height="98" class="parking-rect"/>
+    <text x="977.0" y="443.0" text-anchor="middle" class="parking-text">31</text>
+  </g>
+  <g id="place-A-32" class="parking-place is-free" data-place-key="А32" data-place-code="A32" data-floor="А" data-floor-code="A" data-number="32">
+    <rect x="1024" y="388" width="58" height="98" class="parking-rect"/>
+    <text x="1053.0" y="443.0" text-anchor="middle" class="parking-text">32</text>
+  </g>
+  <g id="place-A-33" class="parking-place is-free" data-place-key="А33" data-place-code="A33" data-floor="А" data-floor-code="A" data-number="33">
+    <rect x="1100" y="388" width="58" height="98" class="parking-rect"/>
+    <text x="1129.0" y="443.0" text-anchor="middle" class="parking-text">33</text>
+  </g>
+  <g id="place-A-44" class="parking-place is-free" data-place-key="А44" data-place-code="A44" data-floor="А" data-floor-code="A" data-number="44">
+    <rect x="340" y="498" width="58" height="98" class="parking-rect"/>
+    <text x="369.0" y="553.0" text-anchor="middle" class="parking-text">44</text>
+  </g>
+  <g id="place-A-43" class="parking-place is-free" data-place-key="А43" data-place-code="A43" data-floor="А" data-floor-code="A" data-number="43">
+    <rect x="416" y="498" width="58" height="98" class="parking-rect"/>
+    <text x="445.0" y="553.0" text-anchor="middle" class="parking-text">43</text>
+  </g>
+  <g id="place-A-42" class="parking-place is-free" data-place-key="А42" data-place-code="A42" data-floor="А" data-floor-code="A" data-number="42">
+    <rect x="492" y="498" width="58" height="98" class="parking-rect"/>
+    <text x="521.0" y="553.0" text-anchor="middle" class="parking-text">42</text>
+  </g>
+  <g id="place-A-41" class="parking-place is-free" data-place-key="А41" data-place-code="A41" data-floor="А" data-floor-code="A" data-number="41">
+    <rect x="568" y="498" width="58" height="98" class="parking-rect"/>
+    <text x="597.0" y="553.0" text-anchor="middle" class="parking-text">41</text>
+  </g>
+  <g id="place-A-40" class="parking-place is-free" data-place-key="А40" data-place-code="A40" data-floor="А" data-floor-code="A" data-number="40">
+    <rect x="644" y="498" width="58" height="98" class="parking-rect"/>
+    <text x="673.0" y="553.0" text-anchor="middle" class="parking-text">40</text>
+  </g>
+  <g id="place-A-39" class="parking-place is-free" data-place-key="А39" data-place-code="A39" data-floor="А" data-floor-code="A" data-number="39">
+    <rect x="720" y="498" width="58" height="98" class="parking-rect"/>
+    <text x="749.0" y="553.0" text-anchor="middle" class="parking-text">39</text>
+  </g>
+  <g id="place-A-38" class="parking-place is-free" data-place-key="А38" data-place-code="A38" data-floor="А" data-floor-code="A" data-number="38">
+    <rect x="796" y="498" width="58" height="98" class="parking-rect"/>
+    <text x="825.0" y="553.0" text-anchor="middle" class="parking-text">38</text>
+  </g>
+  <g id="place-A-37" class="parking-place is-free" data-place-key="А37" data-place-code="A37" data-floor="А" data-floor-code="A" data-number="37">
+    <rect x="872" y="498" width="58" height="98" class="parking-rect"/>
+    <text x="901.0" y="553.0" text-anchor="middle" class="parking-text">37</text>
+  </g>
+  <g id="place-A-36" class="parking-place is-free" data-place-key="А36" data-place-code="A36" data-floor="А" data-floor-code="A" data-number="36">
+    <rect x="948" y="498" width="58" height="98" class="parking-rect"/>
+    <text x="977.0" y="553.0" text-anchor="middle" class="parking-text">36</text>
+  </g>
+  <g id="place-A-35" class="parking-place is-free" data-place-key="А35" data-place-code="A35" data-floor="А" data-floor-code="A" data-number="35">
+    <rect x="1024" y="498" width="58" height="98" class="parking-rect"/>
+    <text x="1053.0" y="553.0" text-anchor="middle" class="parking-text">35</text>
+  </g>
+  <g id="place-A-34" class="parking-place is-free" data-place-key="А34" data-place-code="A34" data-floor="А" data-floor-code="A" data-number="34">
+    <rect x="1100" y="498" width="58" height="98" class="parking-rect"/>
+    <text x="1129.0" y="553.0" text-anchor="middle" class="parking-text">34</text>
+  </g>
+  <g id="place-A-45" class="parking-place is-free" data-place-key="А45" data-place-code="A45" data-floor="А" data-floor-code="A" data-number="45">
+    <rect x="340" y="666" width="58" height="98" class="parking-rect"/>
+    <text x="369.0" y="721.0" text-anchor="middle" class="parking-text">45</text>
+  </g>
+  <g id="place-A-46" class="parking-place is-free" data-place-key="А46" data-place-code="A46" data-floor="А" data-floor-code="A" data-number="46">
+    <rect x="416" y="666" width="58" height="98" class="parking-rect"/>
+    <text x="445.0" y="721.0" text-anchor="middle" class="parking-text">46</text>
+  </g>
+  <g id="place-A-47" class="parking-place is-free" data-place-key="А47" data-place-code="A47" data-floor="А" data-floor-code="A" data-number="47">
+    <rect x="492" y="666" width="58" height="98" class="parking-rect"/>
+    <text x="521.0" y="721.0" text-anchor="middle" class="parking-text">47</text>
+  </g>
+  <g id="place-A-48" class="parking-place is-free" data-place-key="А48" data-place-code="A48" data-floor="А" data-floor-code="A" data-number="48">
+    <rect x="568" y="666" width="58" height="98" class="parking-rect"/>
+    <text x="597.0" y="721.0" text-anchor="middle" class="parking-text">48</text>
+  </g>
+  <g id="place-A-49" class="parking-place is-free" data-place-key="А49" data-place-code="A49" data-floor="А" data-floor-code="A" data-number="49">
+    <rect x="644" y="666" width="58" height="98" class="parking-rect"/>
+    <text x="673.0" y="721.0" text-anchor="middle" class="parking-text">49</text>
+  </g>
+  <g id="place-A-50" class="parking-place is-free" data-place-key="А50" data-place-code="A50" data-floor="А" data-floor-code="A" data-number="50">
+    <rect x="720" y="666" width="58" height="98" class="parking-rect"/>
+    <text x="749.0" y="721.0" text-anchor="middle" class="parking-text">50</text>
+  </g>
+  <g id="place-A-51" class="parking-place is-free" data-place-key="А51" data-place-code="A51" data-floor="А" data-floor-code="A" data-number="51">
+    <rect x="796" y="666" width="58" height="98" class="parking-rect"/>
+    <text x="825.0" y="721.0" text-anchor="middle" class="parking-text">51</text>
+  </g>
+  <g id="place-A-52" class="parking-place is-free" data-place-key="А52" data-place-code="A52" data-floor="А" data-floor-code="A" data-number="52">
+    <rect x="872" y="666" width="58" height="98" class="parking-rect"/>
+    <text x="901.0" y="721.0" text-anchor="middle" class="parking-text">52</text>
+  </g>
+  <g id="place-A-53" class="parking-place is-free" data-place-key="А53" data-place-code="A53" data-floor="А" data-floor-code="A" data-number="53">
+    <rect x="948" y="666" width="58" height="98" class="parking-rect"/>
+    <text x="977.0" y="721.0" text-anchor="middle" class="parking-text">53</text>
+  </g>
+  <g id="place-A-54" class="parking-place is-free" data-place-key="А54" data-place-code="A54" data-floor="А" data-floor-code="A" data-number="54">
+    <rect x="1024" y="666" width="58" height="98" class="parking-rect"/>
+    <text x="1053.0" y="721.0" text-anchor="middle" class="parking-text">54</text>
+  </g>
+  <g id="place-A-55" class="parking-place is-free" data-place-key="А55" data-place-code="A55" data-floor="А" data-floor-code="A" data-number="55">
+    <rect x="1100" y="666" width="58" height="98" class="parking-rect"/>
+    <text x="1129.0" y="721.0" text-anchor="middle" class="parking-text">55</text>
+  </g>
+  <g id="place-A-66" class="parking-place is-free" data-place-key="А66" data-place-code="A66" data-floor="А" data-floor-code="A" data-number="66">
+    <rect x="340" y="776" width="58" height="98" class="parking-rect"/>
+    <text x="369.0" y="831.0" text-anchor="middle" class="parking-text">66</text>
+  </g>
+  <g id="place-A-65" class="parking-place is-free" data-place-key="А65" data-place-code="A65" data-floor="А" data-floor-code="A" data-number="65">
+    <rect x="416" y="776" width="58" height="98" class="parking-rect"/>
+    <text x="445.0" y="831.0" text-anchor="middle" class="parking-text">65</text>
+  </g>
+  <g id="place-A-64" class="parking-place is-free" data-place-key="А64" data-place-code="A64" data-floor="А" data-floor-code="A" data-number="64">
+    <rect x="492" y="776" width="58" height="98" class="parking-rect"/>
+    <text x="521.0" y="831.0" text-anchor="middle" class="parking-text">64</text>
+  </g>
+  <g id="place-A-63" class="parking-place is-free" data-place-key="А63" data-place-code="A63" data-floor="А" data-floor-code="A" data-number="63">
+    <rect x="568" y="776" width="58" height="98" class="parking-rect"/>
+    <text x="597.0" y="831.0" text-anchor="middle" class="parking-text">63</text>
+  </g>
+  <g id="place-A-62" class="parking-place is-free" data-place-key="А62" data-place-code="A62" data-floor="А" data-floor-code="A" data-number="62">
+    <rect x="644" y="776" width="58" height="98" class="parking-rect"/>
+    <text x="673.0" y="831.0" text-anchor="middle" class="parking-text">62</text>
+  </g>
+  <g id="place-A-61" class="parking-place is-free" data-place-key="А61" data-place-code="A61" data-floor="А" data-floor-code="A" data-number="61">
+    <rect x="720" y="776" width="58" height="98" class="parking-rect"/>
+    <text x="749.0" y="831.0" text-anchor="middle" class="parking-text">61</text>
+  </g>
+  <g id="place-A-60" class="parking-place is-free" data-place-key="А60" data-place-code="A60" data-floor="А" data-floor-code="A" data-number="60">
+    <rect x="796" y="776" width="58" height="98" class="parking-rect"/>
+    <text x="825.0" y="831.0" text-anchor="middle" class="parking-text">60</text>
+  </g>
+  <g id="place-A-59" class="parking-place is-free" data-place-key="А59" data-place-code="A59" data-floor="А" data-floor-code="A" data-number="59">
+    <rect x="872" y="776" width="58" height="98" class="parking-rect"/>
+    <text x="901.0" y="831.0" text-anchor="middle" class="parking-text">59</text>
+  </g>
+  <g id="place-A-58" class="parking-place is-free" data-place-key="А58" data-place-code="A58" data-floor="А" data-floor-code="A" data-number="58">
+    <rect x="948" y="776" width="58" height="98" class="parking-rect"/>
+    <text x="977.0" y="831.0" text-anchor="middle" class="parking-text">58</text>
+  </g>
+  <g id="place-A-57" class="parking-place is-free" data-place-key="А57" data-place-code="A57" data-floor="А" data-floor-code="A" data-number="57">
+    <rect x="1024" y="776" width="58" height="98" class="parking-rect"/>
+    <text x="1053.0" y="831.0" text-anchor="middle" class="parking-text">57</text>
+  </g>
+  <g id="place-A-56" class="parking-place is-free" data-place-key="А56" data-place-code="A56" data-floor="А" data-floor-code="A" data-number="56">
+    <rect x="1100" y="776" width="58" height="98" class="parking-rect"/>
+    <text x="1129.0" y="831.0" text-anchor="middle" class="parking-text">56</text>
+  </g>
+  <g id="place-A-67" class="parking-place is-free" data-place-key="А67" data-place-code="A67" data-floor="А" data-floor-code="A" data-number="67">
+    <rect x="340" y="944" width="58" height="98" class="parking-rect"/>
+    <text x="369.0" y="999.0" text-anchor="middle" class="parking-text">67</text>
+  </g>
+  <g id="place-A-68" class="parking-place is-free" data-place-key="А68" data-place-code="A68" data-floor="А" data-floor-code="A" data-number="68">
+    <rect x="416" y="944" width="58" height="98" class="parking-rect"/>
+    <text x="445.0" y="999.0" text-anchor="middle" class="parking-text">68</text>
+  </g>
+  <g id="place-A-69" class="parking-place is-free" data-place-key="А69" data-place-code="A69" data-floor="А" data-floor-code="A" data-number="69">
+    <rect x="492" y="944" width="58" height="98" class="parking-rect"/>
+    <text x="521.0" y="999.0" text-anchor="middle" class="parking-text">69</text>
+  </g>
+  <g id="place-A-70" class="parking-place is-free" data-place-key="А70" data-place-code="A70" data-floor="А" data-floor-code="A" data-number="70">
+    <rect x="568" y="944" width="58" height="98" class="parking-rect"/>
+    <text x="597.0" y="999.0" text-anchor="middle" class="parking-text">70</text>
+  </g>
+  <g id="place-A-71" class="parking-place is-free" data-place-key="А71" data-place-code="A71" data-floor="А" data-floor-code="A" data-number="71">
+    <rect x="644" y="944" width="58" height="98" class="parking-rect"/>
+    <text x="673.0" y="999.0" text-anchor="middle" class="parking-text">71</text>
+  </g>
+  <g id="place-A-72" class="parking-place is-free" data-place-key="А72" data-place-code="A72" data-floor="А" data-floor-code="A" data-number="72">
+    <rect x="720" y="944" width="58" height="98" class="parking-rect"/>
+    <text x="749.0" y="999.0" text-anchor="middle" class="parking-text">72</text>
+  </g>
+  <g id="place-A-73" class="parking-place is-free" data-place-key="А73" data-place-code="A73" data-floor="А" data-floor-code="A" data-number="73">
+    <rect x="796" y="944" width="58" height="98" class="parking-rect"/>
+    <text x="825.0" y="999.0" text-anchor="middle" class="parking-text">73</text>
+  </g>
+  <g id="place-A-74" class="parking-place is-free" data-place-key="А74" data-place-code="A74" data-floor="А" data-floor-code="A" data-number="74">
+    <rect x="872" y="944" width="58" height="98" class="parking-rect"/>
+    <text x="901.0" y="999.0" text-anchor="middle" class="parking-text">74</text>
+  </g>
+  <g id="place-A-75" class="parking-place is-free" data-place-key="А75" data-place-code="A75" data-floor="А" data-floor-code="A" data-number="75">
+    <rect x="948" y="944" width="58" height="98" class="parking-rect"/>
+    <text x="977.0" y="999.0" text-anchor="middle" class="parking-text">75</text>
+  </g>
+  <g id="place-A-76" class="parking-place is-free" data-place-key="А76" data-place-code="A76" data-floor="А" data-floor-code="A" data-number="76">
+    <rect x="1024" y="944" width="58" height="98" class="parking-rect"/>
+    <text x="1053.0" y="999.0" text-anchor="middle" class="parking-text">76</text>
+  </g>
+  <g id="place-A-77" class="parking-place is-free" data-place-key="А77" data-place-code="A77" data-floor="А" data-floor-code="A" data-number="77">
+    <rect x="1100" y="944" width="58" height="98" class="parking-rect"/>
+    <text x="1129.0" y="999.0" text-anchor="middle" class="parking-text">77</text>
+  </g>
+  <g id="place-A-88" class="parking-place is-free" data-place-key="А88" data-place-code="A88" data-floor="А" data-floor-code="A" data-number="88">
+    <rect x="340" y="1054" width="58" height="98" class="parking-rect"/>
+    <text x="369.0" y="1109.0" text-anchor="middle" class="parking-text">88</text>
+  </g>
+  <g id="place-A-87" class="parking-place is-free" data-place-key="А87" data-place-code="A87" data-floor="А" data-floor-code="A" data-number="87">
+    <rect x="416" y="1054" width="58" height="98" class="parking-rect"/>
+    <text x="445.0" y="1109.0" text-anchor="middle" class="parking-text">87</text>
+  </g>
+  <g id="place-A-86" class="parking-place is-free" data-place-key="А86" data-place-code="A86" data-floor="А" data-floor-code="A" data-number="86">
+    <rect x="492" y="1054" width="58" height="98" class="parking-rect"/>
+    <text x="521.0" y="1109.0" text-anchor="middle" class="parking-text">86</text>
+  </g>
+  <g id="place-A-85" class="parking-place is-free" data-place-key="А85" data-place-code="A85" data-floor="А" data-floor-code="A" data-number="85">
+    <rect x="568" y="1054" width="58" height="98" class="parking-rect"/>
+    <text x="597.0" y="1109.0" text-anchor="middle" class="parking-text">85</text>
+  </g>
+  <g id="place-A-84" class="parking-place is-free" data-place-key="А84" data-place-code="A84" data-floor="А" data-floor-code="A" data-number="84">
+    <rect x="644" y="1054" width="58" height="98" class="parking-rect"/>
+    <text x="673.0" y="1109.0" text-anchor="middle" class="parking-text">84</text>
+  </g>
+  <g id="place-A-83" class="parking-place is-free" data-place-key="А83" data-place-code="A83" data-floor="А" data-floor-code="A" data-number="83">
+    <rect x="720" y="1054" width="58" height="98" class="parking-rect"/>
+    <text x="749.0" y="1109.0" text-anchor="middle" class="parking-text">83</text>
+  </g>
+  <g id="place-A-82" class="parking-place is-free" data-place-key="А82" data-place-code="A82" data-floor="А" data-floor-code="A" data-number="82">
+    <rect x="796" y="1054" width="58" height="98" class="parking-rect"/>
+    <text x="825.0" y="1109.0" text-anchor="middle" class="parking-text">82</text>
+  </g>
+  <g id="place-A-81" class="parking-place is-free" data-place-key="А81" data-place-code="A81" data-floor="А" data-floor-code="A" data-number="81">
+    <rect x="872" y="1054" width="58" height="98" class="parking-rect"/>
+    <text x="901.0" y="1109.0" text-anchor="middle" class="parking-text">81</text>
+  </g>
+  <g id="place-A-80" class="parking-place is-free" data-place-key="А80" data-place-code="A80" data-floor="А" data-floor-code="A" data-number="80">
+    <rect x="948" y="1054" width="58" height="98" class="parking-rect"/>
+    <text x="977.0" y="1109.0" text-anchor="middle" class="parking-text">80</text>
+  </g>
+  <g id="place-A-79" class="parking-place is-free" data-place-key="А79" data-place-code="A79" data-floor="А" data-floor-code="A" data-number="79">
+    <rect x="1024" y="1054" width="58" height="98" class="parking-rect"/>
+    <text x="1053.0" y="1109.0" text-anchor="middle" class="parking-text">79</text>
+  </g>
+  <g id="place-A-78" class="parking-place is-free" data-place-key="А78" data-place-code="A78" data-floor="А" data-floor-code="A" data-number="78">
+    <rect x="1100" y="1054" width="58" height="98" class="parking-rect"/>
+    <text x="1129.0" y="1109.0" text-anchor="middle" class="parking-text">78</text>
+  </g>
+  <g id="place-A-89" class="parking-place is-free" data-place-key="А89" data-place-code="A89" data-floor="А" data-floor-code="A" data-number="89">
+    <rect x="340" y="1222" width="58" height="98" class="parking-rect"/>
+    <text x="369.0" y="1277.0" text-anchor="middle" class="parking-text">89</text>
+  </g>
+  <g id="place-A-90" class="parking-place is-free" data-place-key="А90" data-place-code="A90" data-floor="А" data-floor-code="A" data-number="90">
+    <rect x="416" y="1222" width="58" height="98" class="parking-rect"/>
+    <text x="445.0" y="1277.0" text-anchor="middle" class="parking-text">90</text>
+  </g>
+  <g id="place-A-91" class="parking-place is-free" data-place-key="А91" data-place-code="A91" data-floor="А" data-floor-code="A" data-number="91">
+    <rect x="492" y="1222" width="58" height="98" class="parking-rect"/>
+    <text x="521.0" y="1277.0" text-anchor="middle" class="parking-text">91</text>
+  </g>
+  <g id="place-A-92" class="parking-place is-free" data-place-key="А92" data-place-code="A92" data-floor="А" data-floor-code="A" data-number="92">
+    <rect x="568" y="1222" width="58" height="98" class="parking-rect"/>
+    <text x="597.0" y="1277.0" text-anchor="middle" class="parking-text">92</text>
+  </g>
+  <g id="place-A-93" class="parking-place is-free" data-place-key="А93" data-place-code="A93" data-floor="А" data-floor-code="A" data-number="93">
+    <rect x="644" y="1222" width="58" height="98" class="parking-rect"/>
+    <text x="673.0" y="1277.0" text-anchor="middle" class="parking-text">93</text>
+  </g>
+  <g id="place-A-94" class="parking-place is-free" data-place-key="А94" data-place-code="A94" data-floor="А" data-floor-code="A" data-number="94">
+    <rect x="720" y="1222" width="58" height="98" class="parking-rect"/>
+    <text x="749.0" y="1277.0" text-anchor="middle" class="parking-text">94</text>
+  </g>
+  <g id="place-A-95" class="parking-place is-free" data-place-key="А95" data-place-code="A95" data-floor="А" data-floor-code="A" data-number="95">
+    <rect x="796" y="1222" width="58" height="98" class="parking-rect"/>
+    <text x="825.0" y="1277.0" text-anchor="middle" class="parking-text">95</text>
+  </g>
+  <g id="place-A-96" class="parking-place is-free" data-place-key="А96" data-place-code="A96" data-floor="А" data-floor-code="A" data-number="96">
+    <rect x="872" y="1222" width="58" height="98" class="parking-rect"/>
+    <text x="901.0" y="1277.0" text-anchor="middle" class="parking-text">96</text>
+  </g>
+  <g id="place-A-97" class="parking-place is-free" data-place-key="А97" data-place-code="A97" data-floor="А" data-floor-code="A" data-number="97">
+    <rect x="948" y="1222" width="58" height="98" class="parking-rect"/>
+    <text x="977.0" y="1277.0" text-anchor="middle" class="parking-text">97</text>
+  </g>
+  <g id="place-A-98" class="parking-place is-free" data-place-key="А98" data-place-code="A98" data-floor="А" data-floor-code="A" data-number="98">
+    <rect x="1024" y="1222" width="58" height="98" class="parking-rect"/>
+    <text x="1053.0" y="1277.0" text-anchor="middle" class="parking-text">98</text>
+  </g>
+  <g id="place-A-99" class="parking-place is-free" data-place-key="А99" data-place-code="A99" data-floor="А" data-floor-code="A" data-number="99">
+    <rect x="1100" y="1222" width="58" height="98" class="parking-rect"/>
+    <text x="1129.0" y="1277.0" text-anchor="middle" class="parking-text">99</text>
+  </g>
+</g>
+<g id="floor-B" data-floor="Б" data-floor-code="B">
+  <rect x="40" y="1410" width="1520" height="1340" class="panel"/>
+  <text x="80" y="1480" class="floorLabel">Этаж Б</text>
+  <text x="80" y="1505" class="subLabel">Места 1–99</text>
+  <rect x="320" y="1460" width="858" height="1250" class="parkingArea"/>
+  <rect x="330" y="1694.0" width="838" height="50" class="driveLane"/>
+  <text x="749.0" y="1725.0" text-anchor="middle" class="driveLaneText">проезд</text>
+  <rect x="330" y="1972.0" width="838" height="50" class="driveLane"/>
+  <text x="749.0" y="2003.0" text-anchor="middle" class="driveLaneText">проезд</text>
+  <rect x="330" y="2250.0" width="838" height="50" class="driveLane"/>
+  <text x="749.0" y="2281.0" text-anchor="middle" class="driveLaneText">проезд</text>
+  <rect x="330" y="2528.0" width="838" height="50" class="driveLane"/>
+  <text x="749.0" y="2559.0" text-anchor="middle" class="driveLaneText">проезд</text>
+  <g id="place-B-1" class="parking-place is-free" data-place-key="Б1" data-place-code="B1" data-floor="Б" data-floor-code="B" data-number="1">
+    <rect x="340" y="1480" width="58" height="98" class="parking-rect"/>
+    <text x="369.0" y="1535.0" text-anchor="middle" class="parking-text">1</text>
+  </g>
+  <g id="place-B-2" class="parking-place is-free" data-place-key="Б2" data-place-code="B2" data-floor="Б" data-floor-code="B" data-number="2">
+    <rect x="416" y="1480" width="58" height="98" class="parking-rect"/>
+    <text x="445.0" y="1535.0" text-anchor="middle" class="parking-text">2</text>
+  </g>
+  <g id="place-B-3" class="parking-place is-free" data-place-key="Б3" data-place-code="B3" data-floor="Б" data-floor-code="B" data-number="3">
+    <rect x="492" y="1480" width="58" height="98" class="parking-rect"/>
+    <text x="521.0" y="1535.0" text-anchor="middle" class="parking-text">3</text>
+  </g>
+  <g id="place-B-4" class="parking-place is-free" data-place-key="Б4" data-place-code="B4" data-floor="Б" data-floor-code="B" data-number="4">
+    <rect x="568" y="1480" width="58" height="98" class="parking-rect"/>
+    <text x="597.0" y="1535.0" text-anchor="middle" class="parking-text">4</text>
+  </g>
+  <g id="place-B-5" class="parking-place is-free" data-place-key="Б5" data-place-code="B5" data-floor="Б" data-floor-code="B" data-number="5">
+    <rect x="644" y="1480" width="58" height="98" class="parking-rect"/>
+    <text x="673.0" y="1535.0" text-anchor="middle" class="parking-text">5</text>
+  </g>
+  <g id="place-B-6" class="parking-place is-free" data-place-key="Б6" data-place-code="B6" data-floor="Б" data-floor-code="B" data-number="6">
+    <rect x="720" y="1480" width="58" height="98" class="parking-rect"/>
+    <text x="749.0" y="1535.0" text-anchor="middle" class="parking-text">6</text>
+  </g>
+  <g id="place-B-7" class="parking-place is-free" data-place-key="Б7" data-place-code="B7" data-floor="Б" data-floor-code="B" data-number="7">
+    <rect x="796" y="1480" width="58" height="98" class="parking-rect"/>
+    <text x="825.0" y="1535.0" text-anchor="middle" class="parking-text">7</text>
+  </g>
+  <g id="place-B-8" class="parking-place is-free" data-place-key="Б8" data-place-code="B8" data-floor="Б" data-floor-code="B" data-number="8">
+    <rect x="872" y="1480" width="58" height="98" class="parking-rect"/>
+    <text x="901.0" y="1535.0" text-anchor="middle" class="parking-text">8</text>
+  </g>
+  <g id="place-B-9" class="parking-place is-free" data-place-key="Б9" data-place-code="B9" data-floor="Б" data-floor-code="B" data-number="9">
+    <rect x="948" y="1480" width="58" height="98" class="parking-rect"/>
+    <text x="977.0" y="1535.0" text-anchor="middle" class="parking-text">9</text>
+  </g>
+  <g id="place-B-10" class="parking-place is-free" data-place-key="Б10" data-place-code="B10" data-floor="Б" data-floor-code="B" data-number="10">
+    <rect x="1024" y="1480" width="58" height="98" class="parking-rect"/>
+    <text x="1053.0" y="1535.0" text-anchor="middle" class="parking-text">10</text>
+  </g>
+  <g id="place-B-11" class="parking-place is-free" data-place-key="Б11" data-place-code="B11" data-floor="Б" data-floor-code="B" data-number="11">
+    <rect x="1100" y="1480" width="58" height="98" class="parking-rect"/>
+    <text x="1129.0" y="1535.0" text-anchor="middle" class="parking-text">11</text>
+  </g>
+  <g id="place-B-22" class="parking-place is-free" data-place-key="Б22" data-place-code="B22" data-floor="Б" data-floor-code="B" data-number="22">
+    <rect x="340" y="1590" width="58" height="98" class="parking-rect"/>
+    <text x="369.0" y="1645.0" text-anchor="middle" class="parking-text">22</text>
+  </g>
+  <g id="place-B-21" class="parking-place is-free" data-place-key="Б21" data-place-code="B21" data-floor="Б" data-floor-code="B" data-number="21">
+    <rect x="416" y="1590" width="58" height="98" class="parking-rect"/>
+    <text x="445.0" y="1645.0" text-anchor="middle" class="parking-text">21</text>
+  </g>
+  <g id="place-B-20" class="parking-place is-free" data-place-key="Б20" data-place-code="B20" data-floor="Б" data-floor-code="B" data-number="20">
+    <rect x="492" y="1590" width="58" height="98" class="parking-rect"/>
+    <text x="521.0" y="1645.0" text-anchor="middle" class="parking-text">20</text>
+  </g>
+  <g id="place-B-19" class="parking-place is-free" data-place-key="Б19" data-place-code="B19" data-floor="Б" data-floor-code="B" data-number="19">
+    <rect x="568" y="1590" width="58" height="98" class="parking-rect"/>
+    <text x="597.0" y="1645.0" text-anchor="middle" class="parking-text">19</text>
+  </g>
+  <g id="place-B-18" class="parking-place is-free" data-place-key="Б18" data-place-code="B18" data-floor="Б" data-floor-code="B" data-number="18">
+    <rect x="644" y="1590" width="58" height="98" class="parking-rect"/>
+    <text x="673.0" y="1645.0" text-anchor="middle" class="parking-text">18</text>
+  </g>
+  <g id="place-B-17" class="parking-place is-free" data-place-key="Б17" data-place-code="B17" data-floor="Б" data-floor-code="B" data-number="17">
+    <rect x="720" y="1590" width="58" height="98" class="parking-rect"/>
+    <text x="749.0" y="1645.0" text-anchor="middle" class="parking-text">17</text>
+  </g>
+  <g id="place-B-16" class="parking-place is-free" data-place-key="Б16" data-place-code="B16" data-floor="Б" data-floor-code="B" data-number="16">
+    <rect x="796" y="1590" width="58" height="98" class="parking-rect"/>
+    <text x="825.0" y="1645.0" text-anchor="middle" class="parking-text">16</text>
+  </g>
+  <g id="place-B-15" class="parking-place is-free" data-place-key="Б15" data-place-code="B15" data-floor="Б" data-floor-code="B" data-number="15">
+    <rect x="872" y="1590" width="58" height="98" class="parking-rect"/>
+    <text x="901.0" y="1645.0" text-anchor="middle" class="parking-text">15</text>
+  </g>
+  <g id="place-B-14" class="parking-place is-free" data-place-key="Б14" data-place-code="B14" data-floor="Б" data-floor-code="B" data-number="14">
+    <rect x="948" y="1590" width="58" height="98" class="parking-rect"/>
+    <text x="977.0" y="1645.0" text-anchor="middle" class="parking-text">14</text>
+  </g>
+  <g id="place-B-13" class="parking-place is-free" data-place-key="Б13" data-place-code="B13" data-floor="Б" data-floor-code="B" data-number="13">
+    <rect x="1024" y="1590" width="58" height="98" class="parking-rect"/>
+    <text x="1053.0" y="1645.0" text-anchor="middle" class="parking-text">13</text>
+  </g>
+  <g id="place-B-12" class="parking-place is-free" data-place-key="Б12" data-place-code="B12" data-floor="Б" data-floor-code="B" data-number="12">
+    <rect x="1100" y="1590" width="58" height="98" class="parking-rect"/>
+    <text x="1129.0" y="1645.0" text-anchor="middle" class="parking-text">12</text>
+  </g>
+  <g id="place-B-23" class="parking-place is-free" data-place-key="Б23" data-place-code="B23" data-floor="Б" data-floor-code="B" data-number="23">
+    <rect x="340" y="1758" width="58" height="98" class="parking-rect"/>
+    <text x="369.0" y="1813.0" text-anchor="middle" class="parking-text">23</text>
+  </g>
+  <g id="place-B-24" class="parking-place is-free" data-place-key="Б24" data-place-code="B24" data-floor="Б" data-floor-code="B" data-number="24">
+    <rect x="416" y="1758" width="58" height="98" class="parking-rect"/>
+    <text x="445.0" y="1813.0" text-anchor="middle" class="parking-text">24</text>
+  </g>
+  <g id="place-B-25" class="parking-place is-free" data-place-key="Б25" data-place-code="B25" data-floor="Б" data-floor-code="B" data-number="25">
+    <rect x="492" y="1758" width="58" height="98" class="parking-rect"/>
+    <text x="521.0" y="1813.0" text-anchor="middle" class="parking-text">25</text>
+  </g>
+  <g id="place-B-26" class="parking-place is-free" data-place-key="Б26" data-place-code="B26" data-floor="Б" data-floor-code="B" data-number="26">
+    <rect x="568" y="1758" width="58" height="98" class="parking-rect"/>
+    <text x="597.0" y="1813.0" text-anchor="middle" class="parking-text">26</text>
+  </g>
+  <g id="place-B-27" class="parking-place is-free" data-place-key="Б27" data-place-code="B27" data-floor="Б" data-floor-code="B" data-number="27">
+    <rect x="644" y="1758" width="58" height="98" class="parking-rect"/>
+    <text x="673.0" y="1813.0" text-anchor="middle" class="parking-text">27</text>
+  </g>
+  <g id="place-B-28" class="parking-place is-free" data-place-key="Б28" data-place-code="B28" data-floor="Б" data-floor-code="B" data-number="28">
+    <rect x="720" y="1758" width="58" height="98" class="parking-rect"/>
+    <text x="749.0" y="1813.0" text-anchor="middle" class="parking-text">28</text>
+  </g>
+  <g id="place-B-29" class="parking-place is-free" data-place-key="Б29" data-place-code="B29" data-floor="Б" data-floor-code="B" data-number="29">
+    <rect x="796" y="1758" width="58" height="98" class="parking-rect"/>
+    <text x="825.0" y="1813.0" text-anchor="middle" class="parking-text">29</text>
+  </g>
+  <g id="place-B-30" class="parking-place is-free" data-place-key="Б30" data-place-code="B30" data-floor="Б" data-floor-code="B" data-number="30">
+    <rect x="872" y="1758" width="58" height="98" class="parking-rect"/>
+    <text x="901.0" y="1813.0" text-anchor="middle" class="parking-text">30</text>
+  </g>
+  <g id="place-B-31" class="parking-place is-free" data-place-key="Б31" data-place-code="B31" data-floor="Б" data-floor-code="B" data-number="31">
+    <rect x="948" y="1758" width="58" height="98" class="parking-rect"/>
+    <text x="977.0" y="1813.0" text-anchor="middle" class="parking-text">31</text>
+  </g>
+  <g id="place-B-32" class="parking-place is-free" data-place-key="Б32" data-place-code="B32" data-floor="Б" data-floor-code="B" data-number="32">
+    <rect x="1024" y="1758" width="58" height="98" class="parking-rect"/>
+    <text x="1053.0" y="1813.0" text-anchor="middle" class="parking-text">32</text>
+  </g>
+  <g id="place-B-33" class="parking-place is-free" data-place-key="Б33" data-place-code="B33" data-floor="Б" data-floor-code="B" data-number="33">
+    <rect x="1100" y="1758" width="58" height="98" class="parking-rect"/>
+    <text x="1129.0" y="1813.0" text-anchor="middle" class="parking-text">33</text>
+  </g>
+  <g id="place-B-44" class="parking-place is-free" data-place-key="Б44" data-place-code="B44" data-floor="Б" data-floor-code="B" data-number="44">
+    <rect x="340" y="1868" width="58" height="98" class="parking-rect"/>
+    <text x="369.0" y="1923.0" text-anchor="middle" class="parking-text">44</text>
+  </g>
+  <g id="place-B-43" class="parking-place is-free" data-place-key="Б43" data-place-code="B43" data-floor="Б" data-floor-code="B" data-number="43">
+    <rect x="416" y="1868" width="58" height="98" class="parking-rect"/>
+    <text x="445.0" y="1923.0" text-anchor="middle" class="parking-text">43</text>
+  </g>
+  <g id="place-B-42" class="parking-place is-free" data-place-key="Б42" data-place-code="B42" data-floor="Б" data-floor-code="B" data-number="42">
+    <rect x="492" y="1868" width="58" height="98" class="parking-rect"/>
+    <text x="521.0" y="1923.0" text-anchor="middle" class="parking-text">42</text>
+  </g>
+  <g id="place-B-41" class="parking-place is-free" data-place-key="Б41" data-place-code="B41" data-floor="Б" data-floor-code="B" data-number="41">
+    <rect x="568" y="1868" width="58" height="98" class="parking-rect"/>
+    <text x="597.0" y="1923.0" text-anchor="middle" class="parking-text">41</text>
+  </g>
+  <g id="place-B-40" class="parking-place is-free" data-place-key="Б40" data-place-code="B40" data-floor="Б" data-floor-code="B" data-number="40">
+    <rect x="644" y="1868" width="58" height="98" class="parking-rect"/>
+    <text x="673.0" y="1923.0" text-anchor="middle" class="parking-text">40</text>
+  </g>
+  <g id="place-B-39" class="parking-place is-free" data-place-key="Б39" data-place-code="B39" data-floor="Б" data-floor-code="B" data-number="39">
+    <rect x="720" y="1868" width="58" height="98" class="parking-rect"/>
+    <text x="749.0" y="1923.0" text-anchor="middle" class="parking-text">39</text>
+  </g>
+  <g id="place-B-38" class="parking-place is-free" data-place-key="Б38" data-place-code="B38" data-floor="Б" data-floor-code="B" data-number="38">
+    <rect x="796" y="1868" width="58" height="98" class="parking-rect"/>
+    <text x="825.0" y="1923.0" text-anchor="middle" class="parking-text">38</text>
+  </g>
+  <g id="place-B-37" class="parking-place is-free" data-place-key="Б37" data-place-code="B37" data-floor="Б" data-floor-code="B" data-number="37">
+    <rect x="872" y="1868" width="58" height="98" class="parking-rect"/>
+    <text x="901.0" y="1923.0" text-anchor="middle" class="parking-text">37</text>
+  </g>
+  <g id="place-B-36" class="parking-place is-free" data-place-key="Б36" data-place-code="B36" data-floor="Б" data-floor-code="B" data-number="36">
+    <rect x="948" y="1868" width="58" height="98" class="parking-rect"/>
+    <text x="977.0" y="1923.0" text-anchor="middle" class="parking-text">36</text>
+  </g>
+  <g id="place-B-35" class="parking-place is-free" data-place-key="Б35" data-place-code="B35" data-floor="Б" data-floor-code="B" data-number="35">
+    <rect x="1024" y="1868" width="58" height="98" class="parking-rect"/>
+    <text x="1053.0" y="1923.0" text-anchor="middle" class="parking-text">35</text>
+  </g>
+  <g id="place-B-34" class="parking-place is-free" data-place-key="Б34" data-place-code="B34" data-floor="Б" data-floor-code="B" data-number="34">
+    <rect x="1100" y="1868" width="58" height="98" class="parking-rect"/>
+    <text x="1129.0" y="1923.0" text-anchor="middle" class="parking-text">34</text>
+  </g>
+  <g id="place-B-45" class="parking-place is-free" data-place-key="Б45" data-place-code="B45" data-floor="Б" data-floor-code="B" data-number="45">
+    <rect x="340" y="2036" width="58" height="98" class="parking-rect"/>
+    <text x="369.0" y="2091.0" text-anchor="middle" class="parking-text">45</text>
+  </g>
+  <g id="place-B-46" class="parking-place is-free" data-place-key="Б46" data-place-code="B46" data-floor="Б" data-floor-code="B" data-number="46">
+    <rect x="416" y="2036" width="58" height="98" class="parking-rect"/>
+    <text x="445.0" y="2091.0" text-anchor="middle" class="parking-text">46</text>
+  </g>
+  <g id="place-B-47" class="parking-place is-free" data-place-key="Б47" data-place-code="B47" data-floor="Б" data-floor-code="B" data-number="47">
+    <rect x="492" y="2036" width="58" height="98" class="parking-rect"/>
+    <text x="521.0" y="2091.0" text-anchor="middle" class="parking-text">47</text>
+  </g>
+  <g id="place-B-48" class="parking-place is-free" data-place-key="Б48" data-place-code="B48" data-floor="Б" data-floor-code="B" data-number="48">
+    <rect x="568" y="2036" width="58" height="98" class="parking-rect"/>
+    <text x="597.0" y="2091.0" text-anchor="middle" class="parking-text">48</text>
+  </g>
+  <g id="place-B-49" class="parking-place is-free" data-place-key="Б49" data-place-code="B49" data-floor="Б" data-floor-code="B" data-number="49">
+    <rect x="644" y="2036" width="58" height="98" class="parking-rect"/>
+    <text x="673.0" y="2091.0" text-anchor="middle" class="parking-text">49</text>
+  </g>
+  <g id="place-B-50" class="parking-place is-free" data-place-key="Б50" data-place-code="B50" data-floor="Б" data-floor-code="B" data-number="50">
+    <rect x="720" y="2036" width="58" height="98" class="parking-rect"/>
+    <text x="749.0" y="2091.0" text-anchor="middle" class="parking-text">50</text>
+  </g>
+  <g id="place-B-51" class="parking-place is-free" data-place-key="Б51" data-place-code="B51" data-floor="Б" data-floor-code="B" data-number="51">
+    <rect x="796" y="2036" width="58" height="98" class="parking-rect"/>
+    <text x="825.0" y="2091.0" text-anchor="middle" class="parking-text">51</text>
+  </g>
+  <g id="place-B-52" class="parking-place is-free" data-place-key="Б52" data-place-code="B52" data-floor="Б" data-floor-code="B" data-number="52">
+    <rect x="872" y="2036" width="58" height="98" class="parking-rect"/>
+    <text x="901.0" y="2091.0" text-anchor="middle" class="parking-text">52</text>
+  </g>
+  <g id="place-B-53" class="parking-place is-free" data-place-key="Б53" data-place-code="B53" data-floor="Б" data-floor-code="B" data-number="53">
+    <rect x="948" y="2036" width="58" height="98" class="parking-rect"/>
+    <text x="977.0" y="2091.0" text-anchor="middle" class="parking-text">53</text>
+  </g>
+  <g id="place-B-54" class="parking-place is-free" data-place-key="Б54" data-place-code="B54" data-floor="Б" data-floor-code="B" data-number="54">
+    <rect x="1024" y="2036" width="58" height="98" class="parking-rect"/>
+    <text x="1053.0" y="2091.0" text-anchor="middle" class="parking-text">54</text>
+  </g>
+  <g id="place-B-55" class="parking-place is-free" data-place-key="Б55" data-place-code="B55" data-floor="Б" data-floor-code="B" data-number="55">
+    <rect x="1100" y="2036" width="58" height="98" class="parking-rect"/>
+    <text x="1129.0" y="2091.0" text-anchor="middle" class="parking-text">55</text>
+  </g>
+  <g id="place-B-66" class="parking-place is-free" data-place-key="Б66" data-place-code="B66" data-floor="Б" data-floor-code="B" data-number="66">
+    <rect x="340" y="2146" width="58" height="98" class="parking-rect"/>
+    <text x="369.0" y="2201.0" text-anchor="middle" class="parking-text">66</text>
+  </g>
+  <g id="place-B-65" class="parking-place is-free" data-place-key="Б65" data-place-code="B65" data-floor="Б" data-floor-code="B" data-number="65">
+    <rect x="416" y="2146" width="58" height="98" class="parking-rect"/>
+    <text x="445.0" y="2201.0" text-anchor="middle" class="parking-text">65</text>
+  </g>
+  <g id="place-B-64" class="parking-place is-free" data-place-key="Б64" data-place-code="B64" data-floor="Б" data-floor-code="B" data-number="64">
+    <rect x="492" y="2146" width="58" height="98" class="parking-rect"/>
+    <text x="521.0" y="2201.0" text-anchor="middle" class="parking-text">64</text>
+  </g>
+  <g id="place-B-63" class="parking-place is-free" data-place-key="Б63" data-place-code="B63" data-floor="Б" data-floor-code="B" data-number="63">
+    <rect x="568" y="2146" width="58" height="98" class="parking-rect"/>
+    <text x="597.0" y="2201.0" text-anchor="middle" class="parking-text">63</text>
+  </g>
+  <g id="place-B-62" class="parking-place is-free" data-place-key="Б62" data-place-code="B62" data-floor="Б" data-floor-code="B" data-number="62">
+    <rect x="644" y="2146" width="58" height="98" class="parking-rect"/>
+    <text x="673.0" y="2201.0" text-anchor="middle" class="parking-text">62</text>
+  </g>
+  <g id="place-B-61" class="parking-place is-free" data-place-key="Б61" data-place-code="B61" data-floor="Б" data-floor-code="B" data-number="61">
+    <rect x="720" y="2146" width="58" height="98" class="parking-rect"/>
+    <text x="749.0" y="2201.0" text-anchor="middle" class="parking-text">61</text>
+  </g>
+  <g id="place-B-60" class="parking-place is-free" data-place-key="Б60" data-place-code="B60" data-floor="Б" data-floor-code="B" data-number="60">
+    <rect x="796" y="2146" width="58" height="98" class="parking-rect"/>
+    <text x="825.0" y="2201.0" text-anchor="middle" class="parking-text">60</text>
+  </g>
+  <g id="place-B-59" class="parking-place is-free" data-place-key="Б59" data-place-code="B59" data-floor="Б" data-floor-code="B" data-number="59">
+    <rect x="872" y="2146" width="58" height="98" class="parking-rect"/>
+    <text x="901.0" y="2201.0" text-anchor="middle" class="parking-text">59</text>
+  </g>
+  <g id="place-B-58" class="parking-place is-free" data-place-key="Б58" data-place-code="B58" data-floor="Б" data-floor-code="B" data-number="58">
+    <rect x="948" y="2146" width="58" height="98" class="parking-rect"/>
+    <text x="977.0" y="2201.0" text-anchor="middle" class="parking-text">58</text>
+  </g>
+  <g id="place-B-57" class="parking-place is-free" data-place-key="Б57" data-place-code="B57" data-floor="Б" data-floor-code="B" data-number="57">
+    <rect x="1024" y="2146" width="58" height="98" class="parking-rect"/>
+    <text x="1053.0" y="2201.0" text-anchor="middle" class="parking-text">57</text>
+  </g>
+  <g id="place-B-56" class="parking-place is-free" data-place-key="Б56" data-place-code="B56" data-floor="Б" data-floor-code="B" data-number="56">
+    <rect x="1100" y="2146" width="58" height="98" class="parking-rect"/>
+    <text x="1129.0" y="2201.0" text-anchor="middle" class="parking-text">56</text>
+  </g>
+  <g id="place-B-67" class="parking-place is-free" data-place-key="Б67" data-place-code="B67" data-floor="Б" data-floor-code="B" data-number="67">
+    <rect x="340" y="2314" width="58" height="98" class="parking-rect"/>
+    <text x="369.0" y="2369.0" text-anchor="middle" class="parking-text">67</text>
+  </g>
+  <g id="place-B-68" class="parking-place is-free" data-place-key="Б68" data-place-code="B68" data-floor="Б" data-floor-code="B" data-number="68">
+    <rect x="416" y="2314" width="58" height="98" class="parking-rect"/>
+    <text x="445.0" y="2369.0" text-anchor="middle" class="parking-text">68</text>
+  </g>
+  <g id="place-B-69" class="parking-place is-free" data-place-key="Б69" data-place-code="B69" data-floor="Б" data-floor-code="B" data-number="69">
+    <rect x="492" y="2314" width="58" height="98" class="parking-rect"/>
+    <text x="521.0" y="2369.0" text-anchor="middle" class="parking-text">69</text>
+  </g>
+  <g id="place-B-70" class="parking-place is-free" data-place-key="Б70" data-place-code="B70" data-floor="Б" data-floor-code="B" data-number="70">
+    <rect x="568" y="2314" width="58" height="98" class="parking-rect"/>
+    <text x="597.0" y="2369.0" text-anchor="middle" class="parking-text">70</text>
+  </g>
+  <g id="place-B-71" class="parking-place is-free" data-place-key="Б71" data-place-code="B71" data-floor="Б" data-floor-code="B" data-number="71">
+    <rect x="644" y="2314" width="58" height="98" class="parking-rect"/>
+    <text x="673.0" y="2369.0" text-anchor="middle" class="parking-text">71</text>
+  </g>
+  <g id="place-B-72" class="parking-place is-free" data-place-key="Б72" data-place-code="B72" data-floor="Б" data-floor-code="B" data-number="72">
+    <rect x="720" y="2314" width="58" height="98" class="parking-rect"/>
+    <text x="749.0" y="2369.0" text-anchor="middle" class="parking-text">72</text>
+  </g>
+  <g id="place-B-73" class="parking-place is-free" data-place-key="Б73" data-place-code="B73" data-floor="Б" data-floor-code="B" data-number="73">
+    <rect x="796" y="2314" width="58" height="98" class="parking-rect"/>
+    <text x="825.0" y="2369.0" text-anchor="middle" class="parking-text">73</text>
+  </g>
+  <g id="place-B-74" class="parking-place is-free" data-place-key="Б74" data-place-code="B74" data-floor="Б" data-floor-code="B" data-number="74">
+    <rect x="872" y="2314" width="58" height="98" class="parking-rect"/>
+    <text x="901.0" y="2369.0" text-anchor="middle" class="parking-text">74</text>
+  </g>
+  <g id="place-B-75" class="parking-place is-free" data-place-key="Б75" data-place-code="B75" data-floor="Б" data-floor-code="B" data-number="75">
+    <rect x="948" y="2314" width="58" height="98" class="parking-rect"/>
+    <text x="977.0" y="2369.0" text-anchor="middle" class="parking-text">75</text>
+  </g>
+  <g id="place-B-76" class="parking-place is-free" data-place-key="Б76" data-place-code="B76" data-floor="Б" data-floor-code="B" data-number="76">
+    <rect x="1024" y="2314" width="58" height="98" class="parking-rect"/>
+    <text x="1053.0" y="2369.0" text-anchor="middle" class="parking-text">76</text>
+  </g>
+  <g id="place-B-77" class="parking-place is-free" data-place-key="Б77" data-place-code="B77" data-floor="Б" data-floor-code="B" data-number="77">
+    <rect x="1100" y="2314" width="58" height="98" class="parking-rect"/>
+    <text x="1129.0" y="2369.0" text-anchor="middle" class="parking-text">77</text>
+  </g>
+  <g id="place-B-88" class="parking-place is-free" data-place-key="Б88" data-place-code="B88" data-floor="Б" data-floor-code="B" data-number="88">
+    <rect x="340" y="2424" width="58" height="98" class="parking-rect"/>
+    <text x="369.0" y="2479.0" text-anchor="middle" class="parking-text">88</text>
+  </g>
+  <g id="place-B-87" class="parking-place is-free" data-place-key="Б87" data-place-code="B87" data-floor="Б" data-floor-code="B" data-number="87">
+    <rect x="416" y="2424" width="58" height="98" class="parking-rect"/>
+    <text x="445.0" y="2479.0" text-anchor="middle" class="parking-text">87</text>
+  </g>
+  <g id="place-B-86" class="parking-place is-free" data-place-key="Б86" data-place-code="B86" data-floor="Б" data-floor-code="B" data-number="86">
+    <rect x="492" y="2424" width="58" height="98" class="parking-rect"/>
+    <text x="521.0" y="2479.0" text-anchor="middle" class="parking-text">86</text>
+  </g>
+  <g id="place-B-85" class="parking-place is-free" data-place-key="Б85" data-place-code="B85" data-floor="Б" data-floor-code="B" data-number="85">
+    <rect x="568" y="2424" width="58" height="98" class="parking-rect"/>
+    <text x="597.0" y="2479.0" text-anchor="middle" class="parking-text">85</text>
+  </g>
+  <g id="place-B-84" class="parking-place is-free" data-place-key="Б84" data-place-code="B84" data-floor="Б" data-floor-code="B" data-number="84">
+    <rect x="644" y="2424" width="58" height="98" class="parking-rect"/>
+    <text x="673.0" y="2479.0" text-anchor="middle" class="parking-text">84</text>
+  </g>
+  <g id="place-B-83" class="parking-place is-free" data-place-key="Б83" data-place-code="B83" data-floor="Б" data-floor-code="B" data-number="83">
+    <rect x="720" y="2424" width="58" height="98" class="parking-rect"/>
+    <text x="749.0" y="2479.0" text-anchor="middle" class="parking-text">83</text>
+  </g>
+  <g id="place-B-82" class="parking-place is-free" data-place-key="Б82" data-place-code="B82" data-floor="Б" data-floor-code="B" data-number="82">
+    <rect x="796" y="2424" width="58" height="98" class="parking-rect"/>
+    <text x="825.0" y="2479.0" text-anchor="middle" class="parking-text">82</text>
+  </g>
+  <g id="place-B-81" class="parking-place is-free" data-place-key="Б81" data-place-code="B81" data-floor="Б" data-floor-code="B" data-number="81">
+    <rect x="872" y="2424" width="58" height="98" class="parking-rect"/>
+    <text x="901.0" y="2479.0" text-anchor="middle" class="parking-text">81</text>
+  </g>
+  <g id="place-B-80" class="parking-place is-free" data-place-key="Б80" data-place-code="B80" data-floor="Б" data-floor-code="B" data-number="80">
+    <rect x="948" y="2424" width="58" height="98" class="parking-rect"/>
+    <text x="977.0" y="2479.0" text-anchor="middle" class="parking-text">80</text>
+  </g>
+  <g id="place-B-79" class="parking-place is-free" data-place-key="Б79" data-place-code="B79" data-floor="Б" data-floor-code="B" data-number="79">
+    <rect x="1024" y="2424" width="58" height="98" class="parking-rect"/>
+    <text x="1053.0" y="2479.0" text-anchor="middle" class="parking-text">79</text>
+  </g>
+  <g id="place-B-78" class="parking-place is-free" data-place-key="Б78" data-place-code="B78" data-floor="Б" data-floor-code="B" data-number="78">
+    <rect x="1100" y="2424" width="58" height="98" class="parking-rect"/>
+    <text x="1129.0" y="2479.0" text-anchor="middle" class="parking-text">78</text>
+  </g>
+  <g id="place-B-89" class="parking-place is-free" data-place-key="Б89" data-place-code="B89" data-floor="Б" data-floor-code="B" data-number="89">
+    <rect x="340" y="2592" width="58" height="98" class="parking-rect"/>
+    <text x="369.0" y="2647.0" text-anchor="middle" class="parking-text">89</text>
+  </g>
+  <g id="place-B-90" class="parking-place is-free" data-place-key="Б90" data-place-code="B90" data-floor="Б" data-floor-code="B" data-number="90">
+    <rect x="416" y="2592" width="58" height="98" class="parking-rect"/>
+    <text x="445.0" y="2647.0" text-anchor="middle" class="parking-text">90</text>
+  </g>
+  <g id="place-B-91" class="parking-place is-free" data-place-key="Б91" data-place-code="B91" data-floor="Б" data-floor-code="B" data-number="91">
+    <rect x="492" y="2592" width="58" height="98" class="parking-rect"/>
+    <text x="521.0" y="2647.0" text-anchor="middle" class="parking-text">91</text>
+  </g>
+  <g id="place-B-92" class="parking-place is-free" data-place-key="Б92" data-place-code="B92" data-floor="Б" data-floor-code="B" data-number="92">
+    <rect x="568" y="2592" width="58" height="98" class="parking-rect"/>
+    <text x="597.0" y="2647.0" text-anchor="middle" class="parking-text">92</text>
+  </g>
+  <g id="place-B-93" class="parking-place is-free" data-place-key="Б93" data-place-code="B93" data-floor="Б" data-floor-code="B" data-number="93">
+    <rect x="644" y="2592" width="58" height="98" class="parking-rect"/>
+    <text x="673.0" y="2647.0" text-anchor="middle" class="parking-text">93</text>
+  </g>
+  <g id="place-B-94" class="parking-place is-free" data-place-key="Б94" data-place-code="B94" data-floor="Б" data-floor-code="B" data-number="94">
+    <rect x="720" y="2592" width="58" height="98" class="parking-rect"/>
+    <text x="749.0" y="2647.0" text-anchor="middle" class="parking-text">94</text>
+  </g>
+  <g id="place-B-95" class="parking-place is-free" data-place-key="Б95" data-place-code="B95" data-floor="Б" data-floor-code="B" data-number="95">
+    <rect x="796" y="2592" width="58" height="98" class="parking-rect"/>
+    <text x="825.0" y="2647.0" text-anchor="middle" class="parking-text">95</text>
+  </g>
+  <g id="place-B-96" class="parking-place is-free" data-place-key="Б96" data-place-code="B96" data-floor="Б" data-floor-code="B" data-number="96">
+    <rect x="872" y="2592" width="58" height="98" class="parking-rect"/>
+    <text x="901.0" y="2647.0" text-anchor="middle" class="parking-text">96</text>
+  </g>
+  <g id="place-B-97" class="parking-place is-free" data-place-key="Б97" data-place-code="B97" data-floor="Б" data-floor-code="B" data-number="97">
+    <rect x="948" y="2592" width="58" height="98" class="parking-rect"/>
+    <text x="977.0" y="2647.0" text-anchor="middle" class="parking-text">97</text>
+  </g>
+  <g id="place-B-98" class="parking-place is-free" data-place-key="Б98" data-place-code="B98" data-floor="Б" data-floor-code="B" data-number="98">
+    <rect x="1024" y="2592" width="58" height="98" class="parking-rect"/>
+    <text x="1053.0" y="2647.0" text-anchor="middle" class="parking-text">98</text>
+  </g>
+  <g id="place-B-99" class="parking-place is-free" data-place-key="Б99" data-place-code="B99" data-floor="Б" data-floor-code="B" data-number="99">
+    <rect x="1100" y="2592" width="58" height="98" class="parking-rect"/>
+    <text x="1129.0" y="2647.0" text-anchor="middle" class="parking-text">99</text>
+  </g>
+</g>
+<g id="floor-V" data-floor="В" data-floor-code="V">
+  <rect x="40" y="2780" width="1520" height="1340" class="panel"/>
+  <text x="80" y="2850" class="floorLabel">Этаж В</text>
+  <text x="80" y="2875" class="subLabel">Места 1–99</text>
+  <rect x="320" y="2830" width="858" height="1250" class="parkingArea"/>
+  <rect x="330" y="3064.0" width="838" height="50" class="driveLane"/>
+  <text x="749.0" y="3095.0" text-anchor="middle" class="driveLaneText">проезд</text>
+  <rect x="330" y="3342.0" width="838" height="50" class="driveLane"/>
+  <text x="749.0" y="3373.0" text-anchor="middle" class="driveLaneText">проезд</text>
+  <rect x="330" y="3620.0" width="838" height="50" class="driveLane"/>
+  <text x="749.0" y="3651.0" text-anchor="middle" class="driveLaneText">проезд</text>
+  <rect x="330" y="3898.0" width="838" height="50" class="driveLane"/>
+  <text x="749.0" y="3929.0" text-anchor="middle" class="driveLaneText">проезд</text>
+  <g id="place-V-1" class="parking-place is-free" data-place-key="В1" data-place-code="V1" data-floor="В" data-floor-code="V" data-number="1">
+    <rect x="340" y="2850" width="58" height="98" class="parking-rect"/>
+    <text x="369.0" y="2905.0" text-anchor="middle" class="parking-text">1</text>
+  </g>
+  <g id="place-V-2" class="parking-place is-free" data-place-key="В2" data-place-code="V2" data-floor="В" data-floor-code="V" data-number="2">
+    <rect x="416" y="2850" width="58" height="98" class="parking-rect"/>
+    <text x="445.0" y="2905.0" text-anchor="middle" class="parking-text">2</text>
+  </g>
+  <g id="place-V-3" class="parking-place is-free" data-place-key="В3" data-place-code="V3" data-floor="В" data-floor-code="V" data-number="3">
+    <rect x="492" y="2850" width="58" height="98" class="parking-rect"/>
+    <text x="521.0" y="2905.0" text-anchor="middle" class="parking-text">3</text>
+  </g>
+  <g id="place-V-4" class="parking-place is-free" data-place-key="В4" data-place-code="V4" data-floor="В" data-floor-code="V" data-number="4">
+    <rect x="568" y="2850" width="58" height="98" class="parking-rect"/>
+    <text x="597.0" y="2905.0" text-anchor="middle" class="parking-text">4</text>
+  </g>
+  <g id="place-V-5" class="parking-place is-free" data-place-key="В5" data-place-code="V5" data-floor="В" data-floor-code="V" data-number="5">
+    <rect x="644" y="2850" width="58" height="98" class="parking-rect"/>
+    <text x="673.0" y="2905.0" text-anchor="middle" class="parking-text">5</text>
+  </g>
+  <g id="place-V-6" class="parking-place is-free" data-place-key="В6" data-place-code="V6" data-floor="В" data-floor-code="V" data-number="6">
+    <rect x="720" y="2850" width="58" height="98" class="parking-rect"/>
+    <text x="749.0" y="2905.0" text-anchor="middle" class="parking-text">6</text>
+  </g>
+  <g id="place-V-7" class="parking-place is-free" data-place-key="В7" data-place-code="V7" data-floor="В" data-floor-code="V" data-number="7">
+    <rect x="796" y="2850" width="58" height="98" class="parking-rect"/>
+    <text x="825.0" y="2905.0" text-anchor="middle" class="parking-text">7</text>
+  </g>
+  <g id="place-V-8" class="parking-place is-free" data-place-key="В8" data-place-code="V8" data-floor="В" data-floor-code="V" data-number="8">
+    <rect x="872" y="2850" width="58" height="98" class="parking-rect"/>
+    <text x="901.0" y="2905.0" text-anchor="middle" class="parking-text">8</text>
+  </g>
+  <g id="place-V-9" class="parking-place is-free" data-place-key="В9" data-place-code="V9" data-floor="В" data-floor-code="V" data-number="9">
+    <rect x="948" y="2850" width="58" height="98" class="parking-rect"/>
+    <text x="977.0" y="2905.0" text-anchor="middle" class="parking-text">9</text>
+  </g>
+  <g id="place-V-10" class="parking-place is-free" data-place-key="В10" data-place-code="V10" data-floor="В" data-floor-code="V" data-number="10">
+    <rect x="1024" y="2850" width="58" height="98" class="parking-rect"/>
+    <text x="1053.0" y="2905.0" text-anchor="middle" class="parking-text">10</text>
+  </g>
+  <g id="place-V-11" class="parking-place is-free" data-place-key="В11" data-place-code="V11" data-floor="В" data-floor-code="V" data-number="11">
+    <rect x="1100" y="2850" width="58" height="98" class="parking-rect"/>
+    <text x="1129.0" y="2905.0" text-anchor="middle" class="parking-text">11</text>
+  </g>
+  <g id="place-V-22" class="parking-place is-free" data-place-key="В22" data-place-code="V22" data-floor="В" data-floor-code="V" data-number="22">
+    <rect x="340" y="2960" width="58" height="98" class="parking-rect"/>
+    <text x="369.0" y="3015.0" text-anchor="middle" class="parking-text">22</text>
+  </g>
+  <g id="place-V-21" class="parking-place is-free" data-place-key="В21" data-place-code="V21" data-floor="В" data-floor-code="V" data-number="21">
+    <rect x="416" y="2960" width="58" height="98" class="parking-rect"/>
+    <text x="445.0" y="3015.0" text-anchor="middle" class="parking-text">21</text>
+  </g>
+  <g id="place-V-20" class="parking-place is-free" data-place-key="В20" data-place-code="V20" data-floor="В" data-floor-code="V" data-number="20">
+    <rect x="492" y="2960" width="58" height="98" class="parking-rect"/>
+    <text x="521.0" y="3015.0" text-anchor="middle" class="parking-text">20</text>
+  </g>
+  <g id="place-V-19" class="parking-place is-free" data-place-key="В19" data-place-code="V19" data-floor="В" data-floor-code="V" data-number="19">
+    <rect x="568" y="2960" width="58" height="98" class="parking-rect"/>
+    <text x="597.0" y="3015.0" text-anchor="middle" class="parking-text">19</text>
+  </g>
+  <g id="place-V-18" class="parking-place is-free" data-place-key="В18" data-place-code="V18" data-floor="В" data-floor-code="V" data-number="18">
+    <rect x="644" y="2960" width="58" height="98" class="parking-rect"/>
+    <text x="673.0" y="3015.0" text-anchor="middle" class="parking-text">18</text>
+  </g>
+  <g id="place-V-17" class="parking-place is-free" data-place-key="В17" data-place-code="V17" data-floor="В" data-floor-code="V" data-number="17">
+    <rect x="720" y="2960" width="58" height="98" class="parking-rect"/>
+    <text x="749.0" y="3015.0" text-anchor="middle" class="parking-text">17</text>
+  </g>
+  <g id="place-V-16" class="parking-place is-free" data-place-key="В16" data-place-code="V16" data-floor="В" data-floor-code="V" data-number="16">
+    <rect x="796" y="2960" width="58" height="98" class="parking-rect"/>
+    <text x="825.0" y="3015.0" text-anchor="middle" class="parking-text">16</text>
+  </g>
+  <g id="place-V-15" class="parking-place is-free" data-place-key="В15" data-place-code="V15" data-floor="В" data-floor-code="V" data-number="15">
+    <rect x="872" y="2960" width="58" height="98" class="parking-rect"/>
+    <text x="901.0" y="3015.0" text-anchor="middle" class="parking-text">15</text>
+  </g>
+  <g id="place-V-14" class="parking-place is-free" data-place-key="В14" data-place-code="V14" data-floor="В" data-floor-code="V" data-number="14">
+    <rect x="948" y="2960" width="58" height="98" class="parking-rect"/>
+    <text x="977.0" y="3015.0" text-anchor="middle" class="parking-text">14</text>
+  </g>
+  <g id="place-V-13" class="parking-place is-free" data-place-key="В13" data-place-code="V13" data-floor="В" data-floor-code="V" data-number="13">
+    <rect x="1024" y="2960" width="58" height="98" class="parking-rect"/>
+    <text x="1053.0" y="3015.0" text-anchor="middle" class="parking-text">13</text>
+  </g>
+  <g id="place-V-12" class="parking-place is-free" data-place-key="В12" data-place-code="V12" data-floor="В" data-floor-code="V" data-number="12">
+    <rect x="1100" y="2960" width="58" height="98" class="parking-rect"/>
+    <text x="1129.0" y="3015.0" text-anchor="middle" class="parking-text">12</text>
+  </g>
+  <g id="place-V-23" class="parking-place is-free" data-place-key="В23" data-place-code="V23" data-floor="В" data-floor-code="V" data-number="23">
+    <rect x="340" y="3128" width="58" height="98" class="parking-rect"/>
+    <text x="369.0" y="3183.0" text-anchor="middle" class="parking-text">23</text>
+  </g>
+  <g id="place-V-24" class="parking-place is-free" data-place-key="В24" data-place-code="V24" data-floor="В" data-floor-code="V" data-number="24">
+    <rect x="416" y="3128" width="58" height="98" class="parking-rect"/>
+    <text x="445.0" y="3183.0" text-anchor="middle" class="parking-text">24</text>
+  </g>
+  <g id="place-V-25" class="parking-place is-free" data-place-key="В25" data-place-code="V25" data-floor="В" data-floor-code="V" data-number="25">
+    <rect x="492" y="3128" width="58" height="98" class="parking-rect"/>
+    <text x="521.0" y="3183.0" text-anchor="middle" class="parking-text">25</text>
+  </g>
+  <g id="place-V-26" class="parking-place is-free" data-place-key="В26" data-place-code="V26" data-floor="В" data-floor-code="V" data-number="26">
+    <rect x="568" y="3128" width="58" height="98" class="parking-rect"/>
+    <text x="597.0" y="3183.0" text-anchor="middle" class="parking-text">26</text>
+  </g>
+  <g id="place-V-27" class="parking-place is-free" data-place-key="В27" data-place-code="V27" data-floor="В" data-floor-code="V" data-number="27">
+    <rect x="644" y="3128" width="58" height="98" class="parking-rect"/>
+    <text x="673.0" y="3183.0" text-anchor="middle" class="parking-text">27</text>
+  </g>
+  <g id="place-V-28" class="parking-place is-free" data-place-key="В28" data-place-code="V28" data-floor="В" data-floor-code="V" data-number="28">
+    <rect x="720" y="3128" width="58" height="98" class="parking-rect"/>
+    <text x="749.0" y="3183.0" text-anchor="middle" class="parking-text">28</text>
+  </g>
+  <g id="place-V-29" class="parking-place is-free" data-place-key="В29" data-place-code="V29" data-floor="В" data-floor-code="V" data-number="29">
+    <rect x="796" y="3128" width="58" height="98" class="parking-rect"/>
+    <text x="825.0" y="3183.0" text-anchor="middle" class="parking-text">29</text>
+  </g>
+  <g id="place-V-30" class="parking-place is-free" data-place-key="В30" data-place-code="V30" data-floor="В" data-floor-code="V" data-number="30">
+    <rect x="872" y="3128" width="58" height="98" class="parking-rect"/>
+    <text x="901.0" y="3183.0" text-anchor="middle" class="parking-text">30</text>
+  </g>
+  <g id="place-V-31" class="parking-place is-free" data-place-key="В31" data-place-code="V31" data-floor="В" data-floor-code="V" data-number="31">
+    <rect x="948" y="3128" width="58" height="98" class="parking-rect"/>
+    <text x="977.0" y="3183.0" text-anchor="middle" class="parking-text">31</text>
+  </g>
+  <g id="place-V-32" class="parking-place is-free" data-place-key="В32" data-place-code="V32" data-floor="В" data-floor-code="V" data-number="32">
+    <rect x="1024" y="3128" width="58" height="98" class="parking-rect"/>
+    <text x="1053.0" y="3183.0" text-anchor="middle" class="parking-text">32</text>
+  </g>
+  <g id="place-V-33" class="parking-place is-free" data-place-key="В33" data-place-code="V33" data-floor="В" data-floor-code="V" data-number="33">
+    <rect x="1100" y="3128" width="58" height="98" class="parking-rect"/>
+    <text x="1129.0" y="3183.0" text-anchor="middle" class="parking-text">33</text>
+  </g>
+  <g id="place-V-44" class="parking-place is-free" data-place-key="В44" data-place-code="V44" data-floor="В" data-floor-code="V" data-number="44">
+    <rect x="340" y="3238" width="58" height="98" class="parking-rect"/>
+    <text x="369.0" y="3293.0" text-anchor="middle" class="parking-text">44</text>
+  </g>
+  <g id="place-V-43" class="parking-place is-free" data-place-key="В43" data-place-code="V43" data-floor="В" data-floor-code="V" data-number="43">
+    <rect x="416" y="3238" width="58" height="98" class="parking-rect"/>
+    <text x="445.0" y="3293.0" text-anchor="middle" class="parking-text">43</text>
+  </g>
+  <g id="place-V-42" class="parking-place is-free" data-place-key="В42" data-place-code="V42" data-floor="В" data-floor-code="V" data-number="42">
+    <rect x="492" y="3238" width="58" height="98" class="parking-rect"/>
+    <text x="521.0" y="3293.0" text-anchor="middle" class="parking-text">42</text>
+  </g>
+  <g id="place-V-41" class="parking-place is-free" data-place-key="В41" data-place-code="V41" data-floor="В" data-floor-code="V" data-number="41">
+    <rect x="568" y="3238" width="58" height="98" class="parking-rect"/>
+    <text x="597.0" y="3293.0" text-anchor="middle" class="parking-text">41</text>
+  </g>
+  <g id="place-V-40" class="parking-place is-free" data-place-key="В40" data-place-code="V40" data-floor="В" data-floor-code="V" data-number="40">
+    <rect x="644" y="3238" width="58" height="98" class="parking-rect"/>
+    <text x="673.0" y="3293.0" text-anchor="middle" class="parking-text">40</text>
+  </g>
+  <g id="place-V-39" class="parking-place is-free" data-place-key="В39" data-place-code="V39" data-floor="В" data-floor-code="V" data-number="39">
+    <rect x="720" y="3238" width="58" height="98" class="parking-rect"/>
+    <text x="749.0" y="3293.0" text-anchor="middle" class="parking-text">39</text>
+  </g>
+  <g id="place-V-38" class="parking-place is-free" data-place-key="В38" data-place-code="V38" data-floor="В" data-floor-code="V" data-number="38">
+    <rect x="796" y="3238" width="58" height="98" class="parking-rect"/>
+    <text x="825.0" y="3293.0" text-anchor="middle" class="parking-text">38</text>
+  </g>
+  <g id="place-V-37" class="parking-place is-free" data-place-key="В37" data-place-code="V37" data-floor="В" data-floor-code="V" data-number="37">
+    <rect x="872" y="3238" width="58" height="98" class="parking-rect"/>
+    <text x="901.0" y="3293.0" text-anchor="middle" class="parking-text">37</text>
+  </g>
+  <g id="place-V-36" class="parking-place is-free" data-place-key="В36" data-place-code="V36" data-floor="В" data-floor-code="V" data-number="36">
+    <rect x="948" y="3238" width="58" height="98" class="parking-rect"/>
+    <text x="977.0" y="3293.0" text-anchor="middle" class="parking-text">36</text>
+  </g>
+  <g id="place-V-35" class="parking-place is-free" data-place-key="В35" data-place-code="V35" data-floor="В" data-floor-code="V" data-number="35">
+    <rect x="1024" y="3238" width="58" height="98" class="parking-rect"/>
+    <text x="1053.0" y="3293.0" text-anchor="middle" class="parking-text">35</text>
+  </g>
+  <g id="place-V-34" class="parking-place is-free" data-place-key="В34" data-place-code="V34" data-floor="В" data-floor-code="V" data-number="34">
+    <rect x="1100" y="3238" width="58" height="98" class="parking-rect"/>
+    <text x="1129.0" y="3293.0" text-anchor="middle" class="parking-text">34</text>
+  </g>
+  <g id="place-V-45" class="parking-place is-free" data-place-key="В45" data-place-code="V45" data-floor="В" data-floor-code="V" data-number="45">
+    <rect x="340" y="3406" width="58" height="98" class="parking-rect"/>
+    <text x="369.0" y="3461.0" text-anchor="middle" class="parking-text">45</text>
+  </g>
+  <g id="place-V-46" class="parking-place is-free" data-place-key="В46" data-place-code="V46" data-floor="В" data-floor-code="V" data-number="46">
+    <rect x="416" y="3406" width="58" height="98" class="parking-rect"/>
+    <text x="445.0" y="3461.0" text-anchor="middle" class="parking-text">46</text>
+  </g>
+  <g id="place-V-47" class="parking-place is-free" data-place-key="В47" data-place-code="V47" data-floor="В" data-floor-code="V" data-number="47">
+    <rect x="492" y="3406" width="58" height="98" class="parking-rect"/>
+    <text x="521.0" y="3461.0" text-anchor="middle" class="parking-text">47</text>
+  </g>
+  <g id="place-V-48" class="parking-place is-free" data-place-key="В48" data-place-code="V48" data-floor="В" data-floor-code="V" data-number="48">
+    <rect x="568" y="3406" width="58" height="98" class="parking-rect"/>
+    <text x="597.0" y="3461.0" text-anchor="middle" class="parking-text">48</text>
+  </g>
+  <g id="place-V-49" class="parking-place is-free" data-place-key="В49" data-place-code="V49" data-floor="В" data-floor-code="V" data-number="49">
+    <rect x="644" y="3406" width="58" height="98" class="parking-rect"/>
+    <text x="673.0" y="3461.0" text-anchor="middle" class="parking-text">49</text>
+  </g>
+  <g id="place-V-50" class="parking-place is-free" data-place-key="В50" data-place-code="V50" data-floor="В" data-floor-code="V" data-number="50">
+    <rect x="720" y="3406" width="58" height="98" class="parking-rect"/>
+    <text x="749.0" y="3461.0" text-anchor="middle" class="parking-text">50</text>
+  </g>
+  <g id="place-V-51" class="parking-place is-free" data-place-key="В51" data-place-code="V51" data-floor="В" data-floor-code="V" data-number="51">
+    <rect x="796" y="3406" width="58" height="98" class="parking-rect"/>
+    <text x="825.0" y="3461.0" text-anchor="middle" class="parking-text">51</text>
+  </g>
+  <g id="place-V-52" class="parking-place is-free" data-place-key="В52" data-place-code="V52" data-floor="В" data-floor-code="V" data-number="52">
+    <rect x="872" y="3406" width="58" height="98" class="parking-rect"/>
+    <text x="901.0" y="3461.0" text-anchor="middle" class="parking-text">52</text>
+  </g>
+  <g id="place-V-53" class="parking-place is-free" data-place-key="В53" data-place-code="V53" data-floor="В" data-floor-code="V" data-number="53">
+    <rect x="948" y="3406" width="58" height="98" class="parking-rect"/>
+    <text x="977.0" y="3461.0" text-anchor="middle" class="parking-text">53</text>
+  </g>
+  <g id="place-V-54" class="parking-place is-free" data-place-key="В54" data-place-code="V54" data-floor="В" data-floor-code="V" data-number="54">
+    <rect x="1024" y="3406" width="58" height="98" class="parking-rect"/>
+    <text x="1053.0" y="3461.0" text-anchor="middle" class="parking-text">54</text>
+  </g>
+  <g id="place-V-55" class="parking-place is-free" data-place-key="В55" data-place-code="V55" data-floor="В" data-floor-code="V" data-number="55">
+    <rect x="1100" y="3406" width="58" height="98" class="parking-rect"/>
+    <text x="1129.0" y="3461.0" text-anchor="middle" class="parking-text">55</text>
+  </g>
+  <g id="place-V-66" class="parking-place is-free" data-place-key="В66" data-place-code="V66" data-floor="В" data-floor-code="V" data-number="66">
+    <rect x="340" y="3516" width="58" height="98" class="parking-rect"/>
+    <text x="369.0" y="3571.0" text-anchor="middle" class="parking-text">66</text>
+  </g>
+  <g id="place-V-65" class="parking-place is-free" data-place-key="В65" data-place-code="V65" data-floor="В" data-floor-code="V" data-number="65">
+    <rect x="416" y="3516" width="58" height="98" class="parking-rect"/>
+    <text x="445.0" y="3571.0" text-anchor="middle" class="parking-text">65</text>
+  </g>
+  <g id="place-V-64" class="parking-place is-free" data-place-key="В64" data-place-code="V64" data-floor="В" data-floor-code="V" data-number="64">
+    <rect x="492" y="3516" width="58" height="98" class="parking-rect"/>
+    <text x="521.0" y="3571.0" text-anchor="middle" class="parking-text">64</text>
+  </g>
+  <g id="place-V-63" class="parking-place is-free" data-place-key="В63" data-place-code="V63" data-floor="В" data-floor-code="V" data-number="63">
+    <rect x="568" y="3516" width="58" height="98" class="parking-rect"/>
+    <text x="597.0" y="3571.0" text-anchor="middle" class="parking-text">63</text>
+  </g>
+  <g id="place-V-62" class="parking-place is-free" data-place-key="В62" data-place-code="V62" data-floor="В" data-floor-code="V" data-number="62">
+    <rect x="644" y="3516" width="58" height="98" class="parking-rect"/>
+    <text x="673.0" y="3571.0" text-anchor="middle" class="parking-text">62</text>
+  </g>
+  <g id="place-V-61" class="parking-place is-free" data-place-key="В61" data-place-code="V61" data-floor="В" data-floor-code="V" data-number="61">
+    <rect x="720" y="3516" width="58" height="98" class="parking-rect"/>
+    <text x="749.0" y="3571.0" text-anchor="middle" class="parking-text">61</text>
+  </g>
+  <g id="place-V-60" class="parking-place is-free" data-place-key="В60" data-place-code="V60" data-floor="В" data-floor-code="V" data-number="60">
+    <rect x="796" y="3516" width="58" height="98" class="parking-rect"/>
+    <text x="825.0" y="3571.0" text-anchor="middle" class="parking-text">60</text>
+  </g>
+  <g id="place-V-59" class="parking-place is-free" data-place-key="В59" data-place-code="V59" data-floor="В" data-floor-code="V" data-number="59">
+    <rect x="872" y="3516" width="58" height="98" class="parking-rect"/>
+    <text x="901.0" y="3571.0" text-anchor="middle" class="parking-text">59</text>
+  </g>
+  <g id="place-V-58" class="parking-place is-free" data-place-key="В58" data-place-code="V58" data-floor="В" data-floor-code="V" data-number="58">
+    <rect x="948" y="3516" width="58" height="98" class="parking-rect"/>
+    <text x="977.0" y="3571.0" text-anchor="middle" class="parking-text">58</text>
+  </g>
+  <g id="place-V-57" class="parking-place is-free" data-place-key="В57" data-place-code="V57" data-floor="В" data-floor-code="V" data-number="57">
+    <rect x="1024" y="3516" width="58" height="98" class="parking-rect"/>
+    <text x="1053.0" y="3571.0" text-anchor="middle" class="parking-text">57</text>
+  </g>
+  <g id="place-V-56" class="parking-place is-free" data-place-key="В56" data-place-code="V56" data-floor="В" data-floor-code="V" data-number="56">
+    <rect x="1100" y="3516" width="58" height="98" class="parking-rect"/>
+    <text x="1129.0" y="3571.0" text-anchor="middle" class="parking-text">56</text>
+  </g>
+  <g id="place-V-67" class="parking-place is-free" data-place-key="В67" data-place-code="V67" data-floor="В" data-floor-code="V" data-number="67">
+    <rect x="340" y="3684" width="58" height="98" class="parking-rect"/>
+    <text x="369.0" y="3739.0" text-anchor="middle" class="parking-text">67</text>
+  </g>
+  <g id="place-V-68" class="parking-place is-free" data-place-key="В68" data-place-code="V68" data-floor="В" data-floor-code="V" data-number="68">
+    <rect x="416" y="3684" width="58" height="98" class="parking-rect"/>
+    <text x="445.0" y="3739.0" text-anchor="middle" class="parking-text">68</text>
+  </g>
+  <g id="place-V-69" class="parking-place is-free" data-place-key="В69" data-place-code="V69" data-floor="В" data-floor-code="V" data-number="69">
+    <rect x="492" y="3684" width="58" height="98" class="parking-rect"/>
+    <text x="521.0" y="3739.0" text-anchor="middle" class="parking-text">69</text>
+  </g>
+  <g id="place-V-70" class="parking-place is-free" data-place-key="В70" data-place-code="V70" data-floor="В" data-floor-code="V" data-number="70">
+    <rect x="568" y="3684" width="58" height="98" class="parking-rect"/>
+    <text x="597.0" y="3739.0" text-anchor="middle" class="parking-text">70</text>
+  </g>
+  <g id="place-V-71" class="parking-place is-free" data-place-key="В71" data-place-code="V71" data-floor="В" data-floor-code="V" data-number="71">
+    <rect x="644" y="3684" width="58" height="98" class="parking-rect"/>
+    <text x="673.0" y="3739.0" text-anchor="middle" class="parking-text">71</text>
+  </g>
+  <g id="place-V-72" class="parking-place is-free" data-place-key="В72" data-place-code="V72" data-floor="В" data-floor-code="V" data-number="72">
+    <rect x="720" y="3684" width="58" height="98" class="parking-rect"/>
+    <text x="749.0" y="3739.0" text-anchor="middle" class="parking-text">72</text>
+  </g>
+  <g id="place-V-73" class="parking-place is-free" data-place-key="В73" data-place-code="V73" data-floor="В" data-floor-code="V" data-number="73">
+    <rect x="796" y="3684" width="58" height="98" class="parking-rect"/>
+    <text x="825.0" y="3739.0" text-anchor="middle" class="parking-text">73</text>
+  </g>
+  <g id="place-V-74" class="parking-place is-free" data-place-key="В74" data-place-code="V74" data-floor="В" data-floor-code="V" data-number="74">
+    <rect x="872" y="3684" width="58" height="98" class="parking-rect"/>
+    <text x="901.0" y="3739.0" text-anchor="middle" class="parking-text">74</text>
+  </g>
+  <g id="place-V-75" class="parking-place is-free" data-place-key="В75" data-place-code="V75" data-floor="В" data-floor-code="V" data-number="75">
+    <rect x="948" y="3684" width="58" height="98" class="parking-rect"/>
+    <text x="977.0" y="3739.0" text-anchor="middle" class="parking-text">75</text>
+  </g>
+  <g id="place-V-76" class="parking-place is-free" data-place-key="В76" data-place-code="V76" data-floor="В" data-floor-code="V" data-number="76">
+    <rect x="1024" y="3684" width="58" height="98" class="parking-rect"/>
+    <text x="1053.0" y="3739.0" text-anchor="middle" class="parking-text">76</text>
+  </g>
+  <g id="place-V-77" class="parking-place is-free" data-place-key="В77" data-place-code="V77" data-floor="В" data-floor-code="V" data-number="77">
+    <rect x="1100" y="3684" width="58" height="98" class="parking-rect"/>
+    <text x="1129.0" y="3739.0" text-anchor="middle" class="parking-text">77</text>
+  </g>
+  <g id="place-V-88" class="parking-place is-free" data-place-key="В88" data-place-code="V88" data-floor="В" data-floor-code="V" data-number="88">
+    <rect x="340" y="3794" width="58" height="98" class="parking-rect"/>
+    <text x="369.0" y="3849.0" text-anchor="middle" class="parking-text">88</text>
+  </g>
+  <g id="place-V-87" class="parking-place is-free" data-place-key="В87" data-place-code="V87" data-floor="В" data-floor-code="V" data-number="87">
+    <rect x="416" y="3794" width="58" height="98" class="parking-rect"/>
+    <text x="445.0" y="3849.0" text-anchor="middle" class="parking-text">87</text>
+  </g>
+  <g id="place-V-86" class="parking-place is-free" data-place-key="В86" data-place-code="V86" data-floor="В" data-floor-code="V" data-number="86">
+    <rect x="492" y="3794" width="58" height="98" class="parking-rect"/>
+    <text x="521.0" y="3849.0" text-anchor="middle" class="parking-text">86</text>
+  </g>
+  <g id="place-V-85" class="parking-place is-free" data-place-key="В85" data-place-code="V85" data-floor="В" data-floor-code="V" data-number="85">
+    <rect x="568" y="3794" width="58" height="98" class="parking-rect"/>
+    <text x="597.0" y="3849.0" text-anchor="middle" class="parking-text">85</text>
+  </g>
+  <g id="place-V-84" class="parking-place is-free" data-place-key="В84" data-place-code="V84" data-floor="В" data-floor-code="V" data-number="84">
+    <rect x="644" y="3794" width="58" height="98" class="parking-rect"/>
+    <text x="673.0" y="3849.0" text-anchor="middle" class="parking-text">84</text>
+  </g>
+  <g id="place-V-83" class="parking-place is-free" data-place-key="В83" data-place-code="V83" data-floor="В" data-floor-code="V" data-number="83">
+    <rect x="720" y="3794" width="58" height="98" class="parking-rect"/>
+    <text x="749.0" y="3849.0" text-anchor="middle" class="parking-text">83</text>
+  </g>
+  <g id="place-V-82" class="parking-place is-free" data-place-key="В82" data-place-code="V82" data-floor="В" data-floor-code="V" data-number="82">
+    <rect x="796" y="3794" width="58" height="98" class="parking-rect"/>
+    <text x="825.0" y="3849.0" text-anchor="middle" class="parking-text">82</text>
+  </g>
+  <g id="place-V-81" class="parking-place is-free" data-place-key="В81" data-place-code="V81" data-floor="В" data-floor-code="V" data-number="81">
+    <rect x="872" y="3794" width="58" height="98" class="parking-rect"/>
+    <text x="901.0" y="3849.0" text-anchor="middle" class="parking-text">81</text>
+  </g>
+  <g id="place-V-80" class="parking-place is-free" data-place-key="В80" data-place-code="V80" data-floor="В" data-floor-code="V" data-number="80">
+    <rect x="948" y="3794" width="58" height="98" class="parking-rect"/>
+    <text x="977.0" y="3849.0" text-anchor="middle" class="parking-text">80</text>
+  </g>
+  <g id="place-V-79" class="parking-place is-free" data-place-key="В79" data-place-code="V79" data-floor="В" data-floor-code="V" data-number="79">
+    <rect x="1024" y="3794" width="58" height="98" class="parking-rect"/>
+    <text x="1053.0" y="3849.0" text-anchor="middle" class="parking-text">79</text>
+  </g>
+  <g id="place-V-78" class="parking-place is-free" data-place-key="В78" data-place-code="V78" data-floor="В" data-floor-code="V" data-number="78">
+    <rect x="1100" y="3794" width="58" height="98" class="parking-rect"/>
+    <text x="1129.0" y="3849.0" text-anchor="middle" class="parking-text">78</text>
+  </g>
+  <g id="place-V-89" class="parking-place is-free" data-place-key="В89" data-place-code="V89" data-floor="В" data-floor-code="V" data-number="89">
+    <rect x="340" y="3962" width="58" height="98" class="parking-rect"/>
+    <text x="369.0" y="4017.0" text-anchor="middle" class="parking-text">89</text>
+  </g>
+  <g id="place-V-90" class="parking-place is-free" data-place-key="В90" data-place-code="V90" data-floor="В" data-floor-code="V" data-number="90">
+    <rect x="416" y="3962" width="58" height="98" class="parking-rect"/>
+    <text x="445.0" y="4017.0" text-anchor="middle" class="parking-text">90</text>
+  </g>
+  <g id="place-V-91" class="parking-place is-free" data-place-key="В91" data-place-code="V91" data-floor="В" data-floor-code="V" data-number="91">
+    <rect x="492" y="3962" width="58" height="98" class="parking-rect"/>
+    <text x="521.0" y="4017.0" text-anchor="middle" class="parking-text">91</text>
+  </g>
+  <g id="place-V-92" class="parking-place is-free" data-place-key="В92" data-place-code="V92" data-floor="В" data-floor-code="V" data-number="92">
+    <rect x="568" y="3962" width="58" height="98" class="parking-rect"/>
+    <text x="597.0" y="4017.0" text-anchor="middle" class="parking-text">92</text>
+  </g>
+  <g id="place-V-93" class="parking-place is-free" data-place-key="В93" data-place-code="V93" data-floor="В" data-floor-code="V" data-number="93">
+    <rect x="644" y="3962" width="58" height="98" class="parking-rect"/>
+    <text x="673.0" y="4017.0" text-anchor="middle" class="parking-text">93</text>
+  </g>
+  <g id="place-V-94" class="parking-place is-free" data-place-key="В94" data-place-code="V94" data-floor="В" data-floor-code="V" data-number="94">
+    <rect x="720" y="3962" width="58" height="98" class="parking-rect"/>
+    <text x="749.0" y="4017.0" text-anchor="middle" class="parking-text">94</text>
+  </g>
+  <g id="place-V-95" class="parking-place is-free" data-place-key="В95" data-place-code="V95" data-floor="В" data-floor-code="V" data-number="95">
+    <rect x="796" y="3962" width="58" height="98" class="parking-rect"/>
+    <text x="825.0" y="4017.0" text-anchor="middle" class="parking-text">95</text>
+  </g>
+  <g id="place-V-96" class="parking-place is-free" data-place-key="В96" data-place-code="V96" data-floor="В" data-floor-code="V" data-number="96">
+    <rect x="872" y="3962" width="58" height="98" class="parking-rect"/>
+    <text x="901.0" y="4017.0" text-anchor="middle" class="parking-text">96</text>
+  </g>
+  <g id="place-V-97" class="parking-place is-free" data-place-key="В97" data-place-code="V97" data-floor="В" data-floor-code="V" data-number="97">
+    <rect x="948" y="3962" width="58" height="98" class="parking-rect"/>
+    <text x="977.0" y="4017.0" text-anchor="middle" class="parking-text">97</text>
+  </g>
+  <g id="place-V-98" class="parking-place is-free" data-place-key="В98" data-place-code="V98" data-floor="В" data-floor-code="V" data-number="98">
+    <rect x="1024" y="3962" width="58" height="98" class="parking-rect"/>
+    <text x="1053.0" y="4017.0" text-anchor="middle" class="parking-text">98</text>
+  </g>
+  <g id="place-V-99" class="parking-place is-free" data-place-key="В99" data-place-code="V99" data-floor="В" data-floor-code="V" data-number="99">
+    <rect x="1100" y="3962" width="58" height="98" class="parking-rect"/>
+    <text x="1129.0" y="4017.0" text-anchor="middle" class="parking-text">99</text>
+  </g>
+</g>
+</svg>
